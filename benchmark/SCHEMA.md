@@ -1,6 +1,6 @@
 # DCTaint data schema
 
-Schema version: 1.0. Data audit date: 2026-11-21.
+Schema version: 1.2. Data audit date: 2026-11-21. Source/API label-numbering update: 2026-11-28.
 
 This schema describes the four worksheets in `ground_truth.xlsx` and `dctaint_analysis.xlsx`. The term ground truth distinguishes study records and authorization annotations from analyzer-specific annotations. It does not certify every retained label, vulnerability identity, or reproduction claim. Evidence qualifications remain in the data.
 
@@ -19,15 +19,31 @@ This schema describes the four worksheets in `ground_truth.xlsx` and `dctaint_an
 
 The 188 authorization annotations are a separate historical population. They must not be equated automatically with the 190 rows classified as authorization in the 497-record corpus. Joins and discrepancies are made explicit rather than repaired through undocumented row deletion or relabeling.
 
+### Source/API label numbering
+
+Within each system and vulnerability ID, repeated `source` values are numbered in their original worksheet row order. The first value remains unchanged; later occurrences receive `2`, `3`, and so on, skipping any label already present for that ID. Thus `getApp`, `getApp` becomes `getApp`, `getApp2`. Repeated `API` labels in the authorization population are treated likewise. Copy tables use the existing `original_sheet` and `original_row` provenance to receive the same label as their source row; copies are not independently renumbered.
+
+For duplicated blank source values, the first stays blank and later occurrences receive `__missing_source_2`, etc. These values still mean that the original source was missing. They do not supply an API or evidence location. Nonduplicated blanks and literal `-` values remain unchanged.
+
+The update changed seven study-row source labels and two authorization-row API labels, propagated to 25 cells across the original and canonical copies. [The complete change map](../source-numbering-map.csv) records workbook, worksheet, row, stable identifier, old value, new value, and whether the original was missing. No record was removed or added. Numeric suffixes are administrative record labels, not verified source-code names or proof that two records describe distinct vulnerabilities.
+
+The pre-existing cross-table identity mappings remain frozen. In particular, separately numbered YARN-8455 entries do not create new `case_id` assignments. Use the original values in the change map when interpreting historical source/API equality; do not infer a match from the newly unique numbered text alone. Four corresponding authorization `mapping_notes` clarify this distinction.
+
 ## Common value conventions
 
 - Blank cells mean that the source or the audit does not provide a value. A blank is not zero, false, a safe result, or evidence that a vulnerability is absent.
-- Literal `-` values in original fields are preserved. They are historical placeholders whose precise meaning is not uniformly documented; they must not be silently converted into `no`, zero, or a negative result.
-- Original text, capitalization, spelling, whitespace, labels, URLs, and numeric annotations are retained unless a correction is explicitly recorded. New provenance fields do not rewrite the original labels.
+- Literal `-` values in original fields are preserved. They are historical placeholders whose precise meaning is not uniformly documented; they must not be silently converted into `no`, zero, or a negative result. Numbered `__missing_source_N` labels also retain missing-source semantics.
+- Original text, capitalization, spelling, whitespace, labels, URLs, and numeric annotations are retained unless a correction is explicitly recorded. The documented source/API numbering is an explicit exception, with every old/new value recorded in the change map.
 - Commit identifiers are full 40-character Git SHAs stored as text. They are interpreted within `repository_url`; the repository may differ from the original study-system label.
 - `evidence_urls` contains newline-separated source URLs. A reference may identify a commit, review, issue, advisory, source artifact, or release manifest. Reference links are not all executable patches.
 - `candidate_case_ids` contains newline-separated `case_id` values. It retains all candidates, including the selected identifier when `case_id` is assigned. Candidate membership is not a claim of a verified one-to-one correspondence. No candidates are represented by a blank cell.
 - `original_row` is the one-based Excel row number, including the source header row in the numbering. `original_sheet` preserves the source worksheet spelling.
+
+### Component definition
+
+A component is a statically identified execution unit corresponding to a process-level or thread-level role. Inter-component communication includes RPCs across processes and asynchronous message passing between thread-level units. Runtime instances of the same role are not counted separately.
+
+This definition follows the manuscript's Inter-component Communication section and applies to the `component` count and `cross-component` label below. This documentation update aligns the definition with the manuscript; it does not recompute or newly verify the retained historical counts or labels.
 
 ## `ground_truth.xlsx`: `Vulnerabilities`
 
@@ -41,8 +57,8 @@ This sheet contains all 17 fields from `dtaintRawdata-with-commits-20261121.xlsx
 | `type` | Original high-level study classification: `input validation`, `fault tolerance`, `authorization`, `authentication`, or `sensitive information leak`. |
 | `root cause` | Original finer-grained annotation. Values include MPC and other codes and free text; punctuation does not define a machine-readable hierarchy. |
 | `impact` | Original impact annotation, such as denial of service, privilege escalation, information disclosure, or remote code execution. It is not a standardized severity score. |
-| `component` | Original numeric component-count annotation. Component granularity is a process. Counts are preserved, not recomputed or newly verified by this release. |
-| `source` | Original source/data-entry annotation, often an API or input label. It is not necessarily a complete file/signature/line location or a DCTaint configuration entry. |
+| `component` | Original numeric count of components under the definition above: statically identified process-level or thread-level roles, without counting runtime instances of the same role separately. Counts are preserved, not recomputed or newly verified by this release. |
+| `source` | Source/data-entry record label, often based on an API or input annotation. Repeated labels may carry the administrative suffix described above; consult the change map for the original value. It is not necessarily a complete file/signature/line location or a DCTaint configuration entry. |
 | `sink` | Original sink/operation annotation, with the same location and configuration limitations as `source`. |
 | `communication type` | Original communication annotation. Observed values are `local`, `rpc`, `RPC`, `servlet`, `rpc+event`, `socket`, `rest`, and `rpc+rest`. Case variants are preserved, including three `RPC` entries. |
 | `repository_url` | Repository to which the two SHA fields refer. This is the authoritative code-attribution field when the original study label is inaccurate. |
@@ -107,12 +123,12 @@ This sheet retains the tool-independent fields of `access-control-vulnerabilitie
 | `case_id` | A study-row identifier only when the mapping establishes a unique eligible match. Blank for ambiguous or unresolved mappings. |
 | `study_system` | Original authorization worksheet's study grouping and spelling. This may differ from the spelling in `Vulnerabilities`; use the explicit identifiers for joins. |
 | `ID` | Original authorization-record identifier, preserved verbatim and not unique. |
-| `API` | Original API or operation annotation. A method name without its path/signature is not a complete independent code location. |
+| `API` | API or operation record label. Repeated labels may carry the administrative suffix described above; the suffix is not part of a verified method name. A method name without its path/signature is not a complete independent code location. |
 | `root cause` | Original authorization classification. It may differ from the corpus or reported evaluation. |
 | `impact` | Original impact annotation. |
 | `metadata` | Original security-relevant variable or metadata annotation. It is not an executable source/sink or sanitizer configuration. |
 | `model` | Original permission-checking mechanism label, M1–M4, as defined below. |
-| `cross-component` | Original annotation of whether the relevant behavior crosses process components. Values and blanks are retained without reclassification. |
+| `cross-component` | Original annotation of whether the relevant behavior crosses components under the definition above, including RPCs across processes and asynchronous message passing between thread-level units. Values and blanks are retained without reclassification. |
 | `URL` | Original issue/advisory URL. |
 | `patch` | Original authorization-workbook patch/reference value. It is preserved separately from the enriched corpus's corrected patch reference. |
 | `candidate_case_ids` | Possible study-row identifiers, including the selected row when one is assigned. This list does not itself select an individual row. |
@@ -130,11 +146,11 @@ The manuscript defines M1–M4 in its Permission Checking Mechanisms section:
 | `M3` | The user obtains a token containing authentication and authorization information; the receiving server checks the token and user. |
 | `M4` | A centralized authorization node checks the request and, if permitted, forwards it to the server, then relays the response. |
 
-These labels describe mechanisms, not analyzer versions, models, configurations, or run results. Preserve compound or otherwise original values as supplied. Process granularity is the authors' component definition; it does not by itself validate every historical count or cross-component label.
+These labels describe mechanisms, not analyzer versions, models, configurations, or run results. Preserve compound or otherwise original values as supplied. The component definition above does not by itself validate every historical count or cross-component label.
 
 ### Authorization mapping statuses
 
-Only an exact original ID and exactly one candidate with an equal, nonmissing `source`/`API` value permit a `case_id` assignment. Equality trims surrounding whitespace only. It does not infer method aliases, signatures, overloads, namespace equivalence, or independent code sites. All same-ID candidates remain visible even when one is selected.
+The existing mappings were established before source/API numbering. Only an exact original ID and exactly one candidate with an equal, nonmissing original `source`/`API` value permitted a `case_id` assignment. Equality trimmed surrounding whitespace only. It did not infer method aliases, signatures, overloads, namespace equivalence, or independent code sites. All same-ID candidates remain visible even when one was selected. The numbering update does not recompute these mappings; recover original values from the change map when checking the historical evidence.
 
 | Value | Rows | Interpretation |
 | --- | ---: | --- |

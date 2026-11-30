@@ -1,0 +1,133 @@
+{
+  "audit_date": "2026-11-28",
+  "source_file": "outputs/m1-keyword-expansion-20261125-2316/results.json",
+  "flow_note": "Reorders existing screening labels into a date-first flow; no records or decisions were changed.",
+  "target_system_count": 16,
+  "extra_shared_component_group": "Hadoop-common is not a newly selected seventeenth system.",
+  "candidate_sources_before_final_cross_channel_merge": 1700,
+  "final_cross_channel_source_duplicates_merged": 2,
+  "raw_search_hit_total": "Not represented by 1700 or1698; retrieval pages, advisory inventories and repeated keyword hits have different units.",
+  "source_record_flow": [
+    {
+      "step": "Candidate source records after merging repeated sources",
+      "excluded": 0,
+      "remaining": 1698
+    },
+    {
+      "step": "Exclude records outside the publication or creation date window",
+      "excluded": 53,
+      "remaining": 1645
+    },
+    {
+      "step": "Exclude records explicitly identified as non-vulnerabilities",
+      "excluded": 387,
+      "remaining": 1258
+    },
+    {
+      "step": "Exclude date-eligible records outside the other study criteria",
+      "excluded": 32,
+      "remaining": 1226
+    },
+    {
+      "step": "Separate pre-cutoff records with official confirmation after cutoff",
+      "excluded": 2,
+      "remaining": 1224
+    },
+    {
+      "step": "Exclude candidates that did not meet the official-confirmation threshold",
+      "excluded": 1150,
+      "remaining": 74
+    }
+  ],
+  "accepted_sources": 74,
+  "normalized_official_vulnerability_entries": 57,
+  "normalization_note": "Many-to-many source-to-CVE/GHSA mapping; one advisory can describe multiple vulnerabilities. Do not label 74-57 as exactly17 duplicate reports.",
+  "channel_counts": {
+    "issue_tracker": {
+      "candidate_sources": 1618,
+      "accepted_sources": 27,
+      "confirmed_entries": 23
+    },
+    "official_advisory": {
+      "candidate_sources": 72,
+      "accepted_sources": 49,
+      "confirmed_entries": 50
+    },
+    "official_security_note": {
+      "candidate_sources": 10,
+      "accepted_sources": 0,
+      "confirmed_entries": 0
+    }
+  },
+  "keyword_counts": {
+    "command injection": {
+      "candidate_sources": 177,
+      "accepted_sources": 8,
+      "confirmed_entries": 7
+    },
+    "XSS": {
+      "candidate_sources": 361,
+      "accepted_sources": 28,
+      "confirmed_entries": 20
+    },
+    "path traversal": {
+      "candidate_sources": 119,
+      "accepted_sources": 5,
+      "confirmed_entries": 5
+    },
+    "information disclosure": {
+      "candidate_sources": 100,
+      "accepted_sources": 20,
+      "confirmed_entries": 19
+    },
+    "plaintext": {
+      "candidate_sources": 958,
+      "accepted_sources": 14,
+      "confirmed_entries": 8
+    }
+  },
+  "channel_overlap_source_records": 2,
+  "channel_overlap_confirmed_entries": 16,
+  "auxiliary_official_security_notes": {
+    "total": 10,
+    "unconfirmed": 8,
+    "outside_window": 2,
+    "accepted": 0
+  },
+  "outside_window_original_labels": {
+    "official_confirmation_after_cutoff": 12,
+    "outside_study_scope": 41
+  },
+  "window_valid_original_labels": {
+    "included": 74,
+    "unconfirmed": 1150,
+    "explicit_non_vulnerability": 387,
+    "official_confirmation_after_cutoff": 2,
+    "outside_study_scope": 32
+  },
+  "confirmation_vs_baseline": {
+    "represented_report_level_match": 29,
+    "unmatched_report_entry": 26,
+    "unresolved_correspondence": 1,
+    "represented_repair_level_match": 1
+  },
+  "critical_interpretation": [
+    "The study is a retrospective supplementary search, not a completed controlled keyword-sensitivity experiment.",
+    "Official-advisory confirmation is stricter than the original manuscript requirement of an exploitable C/I vulnerability supported by source/patch/discussion evidence.",
+    "Unconfirmed reports are not established non-vulnerabilities.",
+    "Expanded subproject coverage and independent advisory searches change scope and source channels as well as keywords.",
+    "No independent human double-coding or inter-rater agreement was measured in this assistant-assisted screening.",
+    "Current text and search indexes do not reproduce the state at the historical cutoff.",
+    "19/257 is a report-count ratio, not an estimate of statistical error or recall."
+  ],
+  "provenance": {
+    "original_relative_path": "outputs/m1-26-eligibility-20261128/search_flow_audit.json",
+    "original_sha256": "76b7675e7f2609caa7f41be84704f19dec5ae7cdf7fe050db2dd48c359fe3fa7",
+    "release_transformations": [
+      "Translate screening labels to English",
+      "Normalize the source reference to a portable relative path",
+      "Retain all original numeric counts, decisions, and interpretation limits"
+    ],
+    "source_inventory_included": false
+  }
+}

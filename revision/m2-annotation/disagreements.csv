@@ -1,0 +1,11 @@
+﻿sample_index,case_id,system,vulnerability_id,source,field,review1_label,review2_label
+14,DCT-0253,MESOS,MESOS-7415,UPDATE_MAINTENANCE_SCHEDULE,is_cross_component,no,yes
+21,DCT-0164,CLOUDSTACK,CLOUDSTACK-CVE-2024-50386,download,security_mechanism,input validation,authorization
+32,DCT-0480,OpenStack,OPENSTACK-CVE-2014-2237,,is_mpc,no,yes
+40,DCT-0127,CLOUDSTACK,CLOUDSTACK-CVE-2014-9593,userdata,security_mechanism,input validation,information flow
+54,DCT-0163,CLOUDSTACK,CLOUDSTACK-CVE-2024-45219,upload,is_cross_component,no,yes
+69,DCT-0042,YARN,YARN-CVE-2014-3627,command arg,security_mechanism,information flow,input validation
+75,DCT-0056,MapReduce,MAPREDUCE-6374,,security_mechanism,authorization,input validation
+81,DCT-0269,MONGODB,SERVER-10689,userdata,is_cross_component,yes,no
+89,DCT-0463,OpenStack,OPENSTACK-CVE-2014-0167,__missing_source_2,is_mpc,no,yes
+97,DCT-0292,MONGODB,MONGODB-CVE-2025-0755,request,is_cross_component,yes,no

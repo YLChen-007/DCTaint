@@ -1,0 +1,4 @@
+﻿decision,n,agreements,disagreements,raw_agreement,expected_agreement,cohens_kappa
+security_mechanism,100,96,4,0.960000000000,0.301600000000,0.942726231386
+is_mpc,100,98,2,0.980000000000,0.656600000000,0.941758881771
+is_cross_component,100,96,4,0.960000000000,0.503200000000,0.919484702093

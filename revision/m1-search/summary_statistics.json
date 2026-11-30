@@ -1,0 +1,109 @@
+{
+  "unit": "canonical official vulnerability report entries; source IDs and original corpus instances are separate units",
+  "provenance": {
+    "final_table_original_relative_path": "reviewer/m1-search-results.csv",
+    "final_table_sha256": "2cd5893021ecce49cc4c3a7b5189fe2e634bdabfe4356189ad46a544d4953b2e",
+    "baseline_statistics_origin": {
+      "original_relative_path": "outputs/m1-26-eligibility-20261128/m1_response_statistics.json",
+      "original_sha256": "24a388e5f0c9b72788bb3e6575a07067c4f1df2b0b9592346bb2ce8edf5fc893",
+      "note": "Baseline category counts retained from final response metadata; MPC count is the original corpus count used in the response."
+    },
+    "screening_audit": "search_flow_audit.json"
+  },
+  "recomputed_from_released_csv": {
+    "confirmed_entries": 57,
+    "distinct_source_records": 74,
+    "category_counts": {
+      "authentication": 7,
+      "authorization": 9,
+      "fault tolerance": 1,
+      "information flow": 11,
+      "input validation": 29
+    },
+    "baseline_relationship_counts": {
+      "represented": 30,
+      "unmatched": 26,
+      "unresolved": 1
+    },
+    "baseline_match_level_counts": {
+      "correspondence unresolved": 1,
+      "no matching baseline report": 26,
+      "repair-level match": 1,
+      "report-level match": 29
+    },
+    "coverage_group_counts": {
+      "additional official subprojects": 6,
+      "previously represented subprojects": 51
+    },
+    "unmatched_category_counts": {
+      "authentication": 4,
+      "authorization": 3,
+      "information flow": 4,
+      "input validation": 15
+    },
+    "unmatched_coverage_group_counts": {
+      "additional official subprojects": 6,
+      "previously represented subprojects": 20
+    },
+    "keyword_entry_counts_overlapping": {
+      "XSS": 20,
+      "command injection": 7,
+      "information disclosure": 19,
+      "path traversal": 5,
+      "plaintext": 8
+    },
+    "channel_entry_counts_overlapping": {
+      "issue_tracker": 23,
+      "official_advisory": 50
+    },
+    "input_validation_and_information_flow": {
+      "numerator": 40,
+      "denominator": 57,
+      "percent": 70.18
+    }
+  },
+  "retained_screening_metadata": {
+    "audit_date": "2026-11-28",
+    "candidate_sources_after_final_cross_channel_merge": 1698,
+    "note": "The raw candidate inventory is not included, so only flow arithmetic is checked here."
+  },
+  "original_corpus_reference": {
+    "instances": 497,
+    "category_counts": {
+      "authentication": 41,
+      "authorization": 190,
+      "input validation": 164,
+      "information flow": 93,
+      "fault tolerance": 9
+    },
+    "mpc_instances": 113
+  },
+  "scale_comparison_reports_to_original_instances": {
+    "numerator": 19,
+    "denominator": 257,
+    "percent": 7.39
+  },
+  "conditional_scenario": {
+    "assumption": "Each unmatched report adds one distinct vulnerability; original counts remain fixed and the unresolved entry is excluded.",
+    "additional_reports": 26,
+    "total": 523,
+    "category_counts": {
+      "authentication": 45,
+      "authorization": 193,
+      "input validation": 179,
+      "information flow": 97,
+      "fault tolerance": 9
+    },
+    "authorization_share": {
+      "numerator": 193,
+      "denominator": 523,
+      "percent": 36.9
+    },
+    "mpc_within_authorization_if_all_added_authorization_reports_are_non_mpc": {
+      "numerator": 113,
+      "denominator": 193,
+      "percent": 58.55
+    },
+    "does_not_update_original_corpus": true
+  }
+}

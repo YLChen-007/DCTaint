@@ -1,0 +1,25 @@
+{
+  "independence_confirmation_date": "2026-11-29",
+  "independence_declaration": "The authors confirmed that both annotators independently relabeled all 100 records without access to the previous classification labels or the other annotator results.",
+  "confirmation_basis": "Author confirmation during revision preparation; no independent observation of the human annotation workflow is claimed.",
+  "annotators": "Two coauthors, each with three years of research experience in distributed systems.",
+  "annotation_dates": "Not recorded in the supplied annotation files.",
+  "source_files": {
+    "inputs/review1.csv": "Current review1.csv, copied byte for byte.",
+    "inputs/review2.csv": "Current review2.csv, copied byte for byte.",
+    "inputs/original-evidence.zip": "Original m2-tester-data.zip, copied byte for byte. Both members include richer case evidence. Their three decision fields match the current CSVs after Chinese yes/no normalization."
+  },
+  "raw_label_policy": "The published reviewer inputs are unchanged. Normalization is performed in memory only when validating the richer ZIP.",
+  "frozen_files_sha256": {
+    "inputs/review1.csv": "7f9e8129a2308f124d92b838d33eacb945157e58f4c56cd66b934f54826bb0b9",
+    "inputs/review2.csv": "809e4dfa53c35c3e19a2858a1c90813a7a107887a645cc5282cb61aaa0e4173b",
+    "inputs/original-evidence.zip": "1b304c4c687904c8fa17cd5726da30e12eebc0c97d817e30d60d8068814d8643",
+    "sample-blinded.csv": "2aa15eb4b16b50eccbb84c8a11b0fef45d65637b2aab21e317d134386b8e64da",
+    "sampling.json": "3659c7e2e5a2a78502dedf2ebad4b2fc300dc9a7bd738bc68b71e70e11ca0636",
+    "adjudication.csv": "6b9d71039d5b9e7a6172bb4c7e66dde1d2264dfeb5625717fb1a93944f6edb51",
+    "reference-differences.csv": "4070083f6afae2654f07daee890f9eb4b5d038f56acd284ab36d863e8cbf6bd1",
+    "adjudication-source.json": "7dc51ab17c5e17cca4c8d93536f4cb6955f7e62c5342a46207f9f72570363dad"
+  },
+  "adjudication_source": "adjudication-source.json",
+  "adjudication_note": "The third-reviewer judgments were imported from the author-designated reference workbook. No new decision dates or code-level rationales were generated."
+}

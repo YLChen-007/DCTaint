@@ -1,0 +1,6 @@
+﻿case_id,system,vulnerability_id,source,field,review1_label,review2_label,reference_label,reference_raw_value,reference_cell,status,resolution,reason,evidence_location
+DCT-0094,HBASE,HBASE-19483,moveServersAndTables,is_cross_component,yes,yes,no,1,Vulnerabilities!G95,needs evidence review; original independent labels retained,,,
+DCT-0160,CLOUDSTACK,CLOUDSTACK-CVE-2025-47849,getUserKeys,is_cross_component,yes,yes,no,1,Vulnerabilities!G161,needs evidence review; original independent labels retained,,,
+DCT-0058,MapReduce,MAPREDUCE-7097,render,is_cross_component,yes,yes,no,1,Vulnerabilities!G59,needs evidence review; original independent labels retained,,,
+DCT-0235,MESOS,MESOS-5164,statistics,is_cross_component,yes,yes,no,1,Vulnerabilities!G236,needs evidence review; original independent labels retained,,,
+DCT-0095,HBASE,HBASE-19483,removeServers,is_cross_component,yes,yes,no,1,Vulnerabilities!G96,needs evidence review; original independent labels retained,,,

@@ -1,0 +1,106 @@
+{
+  "source_workbook": "../../benchmark/ground_truth.xlsx",
+  "source_sheet": "Vulnerabilities",
+  "source_sha256": "dc4963539ea6716c32ec64a88c3fb9c611031606af8c5d9c76877cba771c50d0",
+  "matching_key": "case_id",
+  "source_declaration": "The authors identified this workbook as the third-reviewer results.",
+  "source_mappings": {
+    "security_mechanism": "type",
+    "is_mpc": "root cause",
+    "is_cross_component": "component"
+  },
+  "adjudicated_disagreements": [
+    {
+      "case_id": "DCT-0253",
+      "field": "is_cross_component",
+      "cell": "G254",
+      "source_value": "1",
+      "final_label": "no"
+    },
+    {
+      "case_id": "DCT-0164",
+      "field": "security_mechanism",
+      "cell": "D165",
+      "source_value": "input validation",
+      "final_label": "input validation"
+    },
+    {
+      "case_id": "DCT-0480",
+      "field": "is_mpc",
+      "cell": "E481",
+      "source_value": "WIM",
+      "final_label": "no"
+    },
+    {
+      "case_id": "DCT-0127",
+      "field": "security_mechanism",
+      "cell": "D128",
+      "source_value": "sensitive information leak",
+      "final_label": "information flow"
+    },
+    {
+      "case_id": "DCT-0163",
+      "field": "is_cross_component",
+      "cell": "G164",
+      "source_value": "2",
+      "final_label": "yes"
+    },
+    {
+      "case_id": "DCT-0042",
+      "field": "security_mechanism",
+      "cell": "D43",
+      "source_value": "input validation",
+      "final_label": "input validation"
+    },
+    {
+      "case_id": "DCT-0056",
+      "field": "security_mechanism",
+      "cell": "D57",
+      "source_value": "authorization",
+      "final_label": "authorization"
+    },
+    {
+      "case_id": "DCT-0269",
+      "field": "is_cross_component",
+      "cell": "G270",
+      "source_value": "2",
+      "final_label": "yes"
+    },
+    {
+      "case_id": "DCT-0463",
+      "field": "is_mpc",
+      "cell": "E464",
+      "source_value": "MPC",
+      "final_label": "yes"
+    },
+    {
+      "case_id": "DCT-0292",
+      "field": "is_cross_component",
+      "cell": "G293",
+      "source_value": "1",
+      "final_label": "no"
+    }
+  ],
+  "pending_reference_case_ids": [
+    "DCT-0094",
+    "DCT-0160",
+    "DCT-0058",
+    "DCT-0235",
+    "DCT-0095"
+  ],
+  "source_corpus_counts": {
+    "total": 497,
+    "mechanisms": {
+      "input validation": 164,
+      "fault tolerance": 9,
+      "authorization": 190,
+      "authentication": 41,
+      "sensitive information leak": 93
+    },
+    "mpc": 113,
+    "cross_component": 262
+  },
+  "decision_date": "Not supplied; deliberately left blank.",
+  "historical_adjudication_payload_sha256": "11e7829d2cd5205468a821a1eb59fb3a20433c2c27cff2f8b38a3020a6d6dd45",
+  "note": "Imported reference judgments, not a new code-level correctness review. The additional five differences remain pending and do not alter the pre-adjudication agreement statistics."
+}

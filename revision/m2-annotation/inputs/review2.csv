@@ -1,0 +1,395 @@
+sample_index,case_id,system,vulnerability_id,source,reviewer,security_mechanism,is_mpc,is_cross_component,uncertainty_reason,report_url,patch_url,evidence_urls,repository_url,vulnerable_commit,fixed_commit
+1,DCT-0302,memcached,MEMCACHED-CVE-2018-1000127,request,review2,input validation,no,yes,,https://github.com/memcached/memcached/issues/271,https://github.com/memcached/memcached/commit/a8c4a82787b8b6c256d61bd5c42fb7f92d1bae00,"https://github.com/memcached/memcached/issues/271
+https://github.com/memcached/memcached/commit/a8c4a82787b8b6c256d61bd5c42fb7f92d1bae00
+https://cveawg.mitre.org/api/cve/CVE-2018-1000127
+https://github.com/memcached/memcached/wiki/ReleaseNotes1437",https://github.com/memcached/memcached,2b3312e1bccb3609206da4fc8efd24f7cfd80bdd,a8c4a82787b8b6c256d61bd5c42fb7f92d1bae00
+2,DCT-0426,Kubernetes,K8S-CVE-2022-3172,,review2,authorization,no,yes,,https://nvd.nist.gov/vuln/detail/CVE-2022-3172,https://github.com/kubernetes/kubernetes/pull/112193,"https://github.com/kubernetes/kubernetes/issues/112513
+https://github.com/kubernetes/kubernetes/pull/112330
+https://github.com/kubernetes/kubernetes/pull/112193
+https://github.com/kubernetes/kubernetes/blob/6e9845f766e4d34620835aaa1e5f864211471a50/staging/src/k8s.io/apimachinery/pkg/util/proxy/upgradeaware.go#L259
+https://github.com/kubernetes/kubernetes/blob/0b400cf6aa281d9cb0a60100a208a1fa113d81c8/staging/src/k8s.io/apimachinery/pkg/util/proxy/upgradeaware.go#L261",https://github.com/kubernetes/kubernetes,6e9845f766e4d34620835aaa1e5f864211471a50,0b400cf6aa281d9cb0a60100a208a1fa113d81c8
+3,DCT-0261,MONGODB,MONGODB-CVE-2015-1609,BSON message,review2,input validation,no,yes,,https://jira.mongodb.org/browse/SERVER-17264,https://github.com/mongodb/mongo/commit/394a8569ff14a215c0691aa34440227b2e62a4de,"https://jira.mongodb.org/browse/SERVER-17264
+https://github.com/mongodb/mongo/commit/394a8569ff14a215c0691aa34440227b2e62a4de
+https://cveawg.mitre.org/api/cve/CVE-2015-1609",https://github.com/mongodb/mongo,bc6725d28dd9339dcb3e07e14cfbe868eb4cd563,394a8569ff14a215c0691aa34440227b2e62a4de
+4,DCT-0102,HBASE,HBASE-7331,closeRegion,review2,authorization,yes,yes,,https://issues.apache.org/jira/browse/HBASE-7331,https://github.com/apache/hbase/commit/1ef06216950dcf9a3d5e60c4bef7931d154815e7,"https://github.com/apache/hbase/commit/1ef06216950dcf9a3d5e60c4bef7931d154815e7
+https://issues.apache.org/jira/browse/HBASE-7331
+https://issues.apache.org/jira/secure/attachment/12560494/HBASE-7331_94.patch",https://github.com/apache/hbase,5dbff1427d29bd6df0f78c8a2b29143b029d046e,1ef06216950dcf9a3d5e60c4bef7931d154815e7
+5,DCT-0361,ceph,CEPH-CVE-2020-10753,request,review2,input validation,no,yes,,https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2020-10753,https://github.com/ceph/ceph/commit/1524d3c0c5cb11775313ea1e2bb36a93257947f2,"https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2020-10753
+https://github.com/ceph/ceph/commit/1524d3c0c5cb11775313ea1e2bb36a93257947f2
+https://cveawg.mitre.org/api/cve/CVE-2020-10753",https://github.com/ceph/ceph,0e76c3a743f48167b56de1f9e5b428a0a16f9532,1524d3c0c5cb11775313ea1e2bb36a93257947f2
+6,DCT-0004,HDFS,HDFS-CVE-2017-3162,web,review2,input validation,no,yes,,https://issues.apache.org/jira/browse/HDFS-6252,https://github.com/apache/hadoop/commit/6420249d47d2828382dc5f9135d9c9c0dcfa965b,"https://github.com/apache/hadoop/commit/6420249d47d2828382dc5f9135d9c9c0dcfa965b
+https://issues.apache.org/jira/browse/HDFS-6252
+https://issues.apache.org/jira/secure/attachment/12642045/HDFS-6252.006.patch
+https://www.openwall.com/lists/oss-security/2017/04/26/1",https://github.com/apache/hadoop,ef498235add7ea3751bdbf83fd469d2984c891f5,6420249d47d2828382dc5f9135d9c9c0dcfa965b
+7,DCT-0136,CLOUDSTACK,CLOUDSTACK-CVE-2015-3252,-,review2,fault tolerance,no,no,,https://issues.apache.org/jira/browse/CLOUDSTACK-8613,https://github.com/apache/cloudstack/commit/5d29b63cfa98a15d7734798c5b29a43658d7f112,"https://github.com/apache/cloudstack/commit/5d29b63cfa98a15d7734798c5b29a43658d7f112
+https://issues.apache.org/jira/browse/CLOUDSTACK-8613",https://github.com/apache/cloudstack,ef44c7d305567c99eb1b0ec411a64b4d3582db75,5d29b63cfa98a15d7734798c5b29a43658d7f112
+8,DCT-0477,OpenStack,OPENSTACK-CVE-2013-1977,,review2,authorization,no,no,,https://bugs.launchpad.net/keystone/+bug/1168252,https://review.opendev.org/c/openstack/devstack/+/53248,"https://bugs.launchpad.net/keystone/+bug/1168252
+https://review.opendev.org/c/openstack/devstack/+/53248
+https://bugs.launchpad.net/devstack/+bug/1168252
+http://www.openwall.com/lists/oss-security/2013/04/23/7
+http://www.openwall.com/lists/oss-security/2013/04/19/2",https://github.com/openstack/devstack,7751354b44bc3ce286142d588d18ec919a5e4eff,d561b70930f7184ade05953faa11a47dc250a16c
+9,DCT-0094,HBASE,HBASE-19483,moveServersAndTables,review2,authorization,yes,yes,,https://issues.apache.org/jira/browse/HBASE-19483,https://github.com/apache/hbase/commit/7ddf79946da4bc8f0dfa673b48f29023e5ff5bcf,"https://github.com/apache/hbase/commit/7ddf79946da4bc8f0dfa673b48f29023e5ff5bcf
+https://issues.apache.org/jira/browse/HBASE-19483
+https://issues.apache.org/jira/secure/attachment/12905114/HBASE-19483.master.014.patch
+https://github.com/apache/hbase/commit/81ea657ed14f811c3d1d44aeec82f57786f56689
+https://github.com/apache/hbase/blob/5c2161e390e7dbe59b0fd6ab512e6c140968ded2/hbase-rsgroup/src/main/java/org/apache/hadoop/hbase/rsgroup/RSGroupAdminEndpoint.java#L281-L299
+https://github.com/apache/hbase/blob/5c2161e390e7dbe59b0fd6ab512e6c140968ded2/hbase-rsgroup/src/main/java/org/apache/hadoop/hbase/rsgroup/RSGroupAdminServer.java#L558-L591
+https://github.com/apache/hbase/blob/5c2161e390e7dbe59b0fd6ab512e6c140968ded2/hbase-rsgroup/src/main/java/org/apache/hadoop/hbase/rsgroup/RSGroupInfoManagerImpl.java#L288-L309
+https://github.com/apache/hbase/blob/5c2161e390e7dbe59b0fd6ab512e6c140968ded2/hbase-rsgroup/src/main/java/org/apache/hadoop/hbase/rsgroup/RSGroupInfoManagerImpl.java#L439-L466
+https://github.com/apache/hbase/blob/5c2161e390e7dbe59b0fd6ab512e6c140968ded2/hbase-rsgroup/src/main/java/org/apache/hadoop/hbase/rsgroup/RSGroupInfoManagerImpl.java#L474-L522
+https://github.com/apache/hbase/blob/5c2161e390e7dbe59b0fd6ab512e6c140968ded2/hbase-rsgroup/src/main/java/org/apache/hadoop/hbase/rsgroup/RSGroupInfoManagerImpl.java#L899-L924",https://github.com/apache/hbase,5c2161e390e7dbe59b0fd6ab512e6c140968ded2,7ddf79946da4bc8f0dfa673b48f29023e5ff5bcf
+10,DCT-0446,OpenStack,OPENSTACK-CVE-2015-8749,metadata,review2,information flow,no,yes,,https://bugs.launchpad.net/nova/+bug/1516765,https://github.com/openstack/nova/commit/8b289237ed6d53738c22878decf0c429301cf3d0,"https://bugs.launchpad.net/nova/+bug/1516765
+https://github.com/openstack/nova/commit/8b289237ed6d53738c22878decf0c429301cf3d0
+https://security.openstack.org/ossa/OSSA-2016-002.html
+https://review.opendev.org/c/openstack/nova/+/245987",https://github.com/openstack/nova,f0f91cb63ba7cefdbc17a609362efc9f2fb61a5e,8b289237ed6d53738c22878decf0c429301cf3d0
+11,DCT-0024,HDFS,HDFS-CVE-2021-37404,file,review2,input validation,no,no,,https://nvd.nist.gov/vuln/detail/CVE-2021-37404,https://github.com/apache/hadoop/commit/4972e7a246f4aab665fd04ce72d1848bc5da9d4e,"https://github.com/apache/hadoop/commit/4972e7a246f4aab665fd04ce72d1848bc5da9d4e
+https://nvd.nist.gov/vuln/detail/CVE-2021-37404",https://github.com/apache/hadoop,23e2a0b2021e87599339902353326f338505ba87,4972e7a246f4aab665fd04ce72d1848bc5da9d4e
+12,DCT-0402,Kubernetes,K8S-CVE-2019-11244,,review2,authorization,no,yes,,https://github.com/kubernetes/kubernetes/issues/76676,https://github.com/kubernetes/kubernetes/pull/77874,"https://github.com/kubernetes/kubernetes/issues/76676
+https://github.com/kubernetes/kubernetes/pull/77874
+https://github.com/kubernetes/kubernetes/commit/730bc968b95842022c4c81d607bf6411b459a675
+https://github.com/kubernetes/kubernetes/blob/d823fa23c674363c40e9e196f24b88018f04614f/staging/src/k8s.io/client-go/discovery/cached/disk/cached_discovery.go
+https://github.com/kubernetes/kubernetes/blob/730bc968b95842022c4c81d607bf6411b459a675/staging/src/k8s.io/client-go/discovery/cached/disk/cached_discovery.go",https://github.com/kubernetes/kubernetes,d823fa23c674363c40e9e196f24b88018f04614f,730bc968b95842022c4c81d607bf6411b459a675
+13,DCT-0207,KAFKA,KAFKA-CVE-2018-17196,-,review2,authorization,no,yes,,https://github.com/apache/kafka/pull/6172,https://github.com/apache/kafka/commit/59a0cbb98cef10ddf62d294670aa2e4eb9f8cf8c,"https://github.com/apache/kafka/commit/59a0cbb98cef10ddf62d294670aa2e4eb9f8cf8c
+https://github.com/apache/kafka/pull/6172",https://github.com/apache/kafka,a79771d9bc8ffeb713d3b0c3b281dfeb84592ff0,59a0cbb98cef10ddf62d294670aa2e4eb9f8cf8c
+14,DCT-0253,MESOS,MESOS-7415,UPDATE_MAINTENANCE_SCHEDULE,review2,authorization,yes,yes,,https://issues.apache.org/jira/browse/MESOS-7415,https://github.com/apache/mesos/commit/def0b106a4b0a34138a430e2791f69d4a95f9ab1,"https://issues.apache.org/jira/browse/MESOS-7415
+https://github.com/apache/mesos/commit/def0b106a4b0a34138a430e2791f69d4a95f9ab1",https://github.com/apache/mesos,3f838a15f0183bc97ffe040e3baa4942e8df90e7,def0b106a4b0a34138a430e2791f69d4a95f9ab1
+15,DCT-0340,Redis,REDIS-CVE-2021-32625,request,review2,input validation,no,no,,https://nvd.nist.gov/vuln/detail/CVE-2021-32625,https://github.com/redis/redis/commit/dd27c4e15ee54251093c5895d3681c3894d2b68b,"https://nvd.nist.gov/vuln/detail/CVE-2021-32625
+https://github.com/redis/redis/commit/dd27c4e15ee54251093c5895d3681c3894d2b68b
+https://cveawg.mitre.org/api/cve/CVE-2021-32625
+https://github.com/redis/redis/security/advisories/GHSA-46cp-x4x9-6pfq
+https://github.com/redis/redis/releases/tag/6.0.14
+https://github.com/redis/redis/releases/tag/6.2.4",https://github.com/redis/redis,0506d85122e01e5a94b2e125044a64af6efb350d,dd27c4e15ee54251093c5895d3681c3894d2b68b
+16,DCT-0369,ceph,CEPH-CVE-2020-1699,url,review2,input validation,no,no,,https://nvd.nist.gov/vuln/detail/CVE-2020-1699,https://github.com/ceph/ceph/commit/8392c2cb89a8419411843eaa6bc850ee9d7ef9be,"https://nvd.nist.gov/vuln/detail/CVE-2020-1699
+https://github.com/ceph/ceph/commit/8392c2cb89a8419411843eaa6bc850ee9d7ef9be
+https://cveawg.mitre.org/api/cve/CVE-2020-1699",https://github.com/ceph/ceph,f0aa067ac7a02ee46ea48aa26c6e298b5ea272e9,8392c2cb89a8419411843eaa6bc850ee9d7ef9be
+17,DCT-0401,Kubernetes,K8S-CVE-2019-11243,metadata,review2,information flow,no,yes,,https://github.com/kubernetes/kubernetes/issues/76797,https://github.com/kubernetes/kubernetes/pull/75771,"https://github.com/kubernetes/kubernetes/issues/76797
+https://github.com/kubernetes/kubernetes/pull/75771
+https://github.com/kubernetes/kubernetes/commit/fc556f0d9ba59ac47c76e4d60a9ba261e0c622f3
+https://github.com/kubernetes/kubernetes/blob/bbdba2bd211f34dac552cd4f3ee7a3de9c81703d/staging/src/k8s.io/client-go/rest/config.go
+https://github.com/kubernetes/kubernetes/blob/fc556f0d9ba59ac47c76e4d60a9ba261e0c622f3/staging/src/k8s.io/client-go/rest/config.go",https://github.com/kubernetes/kubernetes,bbdba2bd211f34dac552cd4f3ee7a3de9c81703d,fc556f0d9ba59ac47c76e4d60a9ba261e0c622f3
+18,DCT-0343,Redis,REDIS-CVE-2022-24834,request,review2,input validation,no,no,,https://nvd.nist.gov/vuln/detail/CVE-2022-24834,https://github.com/redis/redis/commit/f6a7c9f9ec9354702cc3143310a24bf3d1507b03,"https://nvd.nist.gov/vuln/detail/CVE-2022-24834
+https://github.com/redis/redis/commit/f6a7c9f9ec9354702cc3143310a24bf3d1507b03
+https://cveawg.mitre.org/api/cve/CVE-2022-24834
+https://github.com/redis/redis/security/advisories/GHSA-p8x2-9v9q-c838",https://github.com/redis/redis,391aa4079c0855aa20929b1e272403937e874d57,f6a7c9f9ec9354702cc3143310a24bf3d1507b03
+19,DCT-0052,YARN,YARN-CVE-2021-25642,conf:file,review2,input validation,no,yes,,https://nvd.nist.gov/vuln/detail/CVE-2021-25642,https://github.com/apache/hadoop/commit/4f112e3138cba4f74a00f48b268b4180a3eed4f1,"https://github.com/apache/hadoop/commit/4f112e3138cba4f74a00f48b268b4180a3eed4f1
+https://nvd.nist.gov/vuln/detail/CVE-2021-25642",https://github.com/apache/hadoop,b4550b3356439f012ca6f97383889e236067e689,4f112e3138cba4f74a00f48b268b4180a3eed4f1
+20,DCT-0200,KAFKA,KAFKA-7510,userdata,review2,information flow,no,yes,,https://issues.apache.org/jira/browse/KAFKA-7510,https://github.com/apache/kafka/commit/f8113c053b1266916ae3ce73385d4ed336ab2730,"https://github.com/apache/kafka/commit/f8113c053b1266916ae3ce73385d4ed336ab2730
+https://issues.apache.org/jira/browse/KAFKA-7510
+https://github.com/apache/kafka/pull/5834",https://github.com/apache/kafka,eb9ca17a7ed6602c363fe1f77f5b98f2915f2c31,f8113c053b1266916ae3ce73385d4ed336ab2730
+21,DCT-0164,CLOUDSTACK,CLOUDSTACK-CVE-2024-50386,download,review2,authorization,no,yes,,https://nvd.nist.gov/vuln/detail/CVE-2024-50386,https://github.com/apache/cloudstack/commit/966b75d0b98df6a0d0e3ed72d447fdc829781755,"https://github.com/apache/cloudstack/commit/966b75d0b98df6a0d0e3ed72d447fdc829781755
+https://nvd.nist.gov/vuln/detail/CVE-2024-50386",https://github.com/apache/cloudstack,54b3519df120255cd43d5ad290ffa0e99a9547aa,966b75d0b98df6a0d0e3ed72d447fdc829781755
+22,DCT-0160,CLOUDSTACK,CLOUDSTACK-CVE-2025-47849,getUserKeys,review2,authorization,no,yes,,https://nvd.nist.gov/vuln/detail/CVE-2025-47849,https://github.com/apache/cloudstack/commit/a0080a04fe66b1b1cf1f67bb674a079d7cab857a,"https://github.com/apache/cloudstack/commit/a0080a04fe66b1b1cf1f67bb674a079d7cab857a
+https://nvd.nist.gov/vuln/detail/CVE-2025-47849
+https://github.com/apache/cloudstack/blob/e2f187912cd5cf97d4ffe7fcdcdc003721be495d/api/src/main/java/org/apache/cloudstack/api/command/admin/user/GetUserKeysCmd.java#L34-L68
+https://github.com/apache/cloudstack/blob/e2f187912cd5cf97d4ffe7fcdcdc003721be495d/server/src/main/java/com/cloud/user/AccountManagerImpl.java#L2853-L2873
+https://github.com/apache/cloudstack/blob/e2f187912cd5cf97d4ffe7fcdcdc003721be495d/server/src/main/java/com/cloud/user/AccountManagerImpl.java#L2458-L2460
+https://github.com/apache/cloudstack/blob/e2f187912cd5cf97d4ffe7fcdcdc003721be495d/engine/schema/src/main/java/com/cloud/user/dao/UserDaoImpl.java#L32-L34
+https://github.com/apache/cloudstack/blob/e2f187912cd5cf97d4ffe7fcdcdc003721be495d/engine/schema/src/main/java/com/cloud/user/UserVO.java#L44-L79
+https://github.com/apache/cloudstack/blob/e2f187912cd5cf97d4ffe7fcdcdc003721be495d/framework/db/src/main/java/com/cloud/utils/db/GenericDaoBase.java#L971-L983
+https://github.com/apache/cloudstack/blob/e2f187912cd5cf97d4ffe7fcdcdc003721be495d/framework/db/src/main/java/com/cloud/utils/db/GenericDaoBase.java#L1034-L1056
+https://docs.cloudstack.apache.org/en/4.15.0.0/installguide/management-server/index.html#install-the-database-server",https://github.com/apache/cloudstack,e2f187912cd5cf97d4ffe7fcdcdc003721be495d,a0080a04fe66b1b1cf1f67bb674a079d7cab857a
+23,DCT-0143,CLOUDSTACK,CLOUDSTACK-CVE-2013-2756,-,review2,authentication,no,yes,,https://mail-archives.apache.org/mod_mbox/cloudstack-dev/201304.mbox/%3C51786984.1060300@stratosec.co%3E,https://github.com/apache/cloudstack/commit/4e538710ad2aae224ffd0f37194f2c5b933e779c,"https://github.com/apache/cloudstack/commit/4e538710ad2aae224ffd0f37194f2c5b933e779c
+https://mail-archives.apache.org/mod_mbox/cloudstack-dev/201304.mbox/%3C51786984.1060300@stratosec.co%3E",https://github.com/apache/cloudstack,fa98e5104674f83ee70c76d873463ba6c7ff2813,4e538710ad2aae224ffd0f37194f2c5b933e779c
+24,DCT-0132,CLOUDSTACK,CLOUDSTACK-CVE-2013-2136,request,review2,input validation,no,yes,,https://issues.apache.org/jira/browse/CLOUDSTACK-2936,https://github.com/apache/cloudstack/commit/b8dae7c57c18b30c3d65440aadbef23c798f34db,"https://github.com/apache/cloudstack/commit/b8dae7c57c18b30c3d65440aadbef23c798f34db
+https://issues.apache.org/jira/browse/CLOUDSTACK-2936",https://github.com/apache/cloudstack,31274387fc0698b5d6e931d5c3e812616128f76b,b8dae7c57c18b30c3d65440aadbef23c798f34db
+25,DCT-0372,ceph,CEPH-CVE-2022-3650,file,review2,authorization,no,no,,https://nvd.nist.gov/vuln/detail/CVE-2022-3650,https://github.com/ceph/ceph/commit/5abc23035e8ee4a46c8da32a8f58da30eb0e195e,"https://nvd.nist.gov/vuln/detail/CVE-2022-3650
+https://github.com/ceph/ceph/commit/5abc23035e8ee4a46c8da32a8f58da30eb0e195e
+https://cveawg.mitre.org/api/cve/CVE-2022-3650",https://github.com/ceph/ceph,5dbac9357634b026d2d21e653362bb4a144e7264,5abc23035e8ee4a46c8da32a8f58da30eb0e195e
+26,DCT-0442,Kubernetes,K8S-CVE-2019-11255,__missing_source_2,review2,authorization,yes,yes,,https://github.com/kubernetes/kubernetes/issues/85233,https://github.com/kubernetes-csi/external-provisioner/pull/352,"https://github.com/kubernetes/kubernetes/issues/85233
+https://github.com/kubernetes-csi/external-provisioner/pull/352
+https://github.com/kubernetes-csi/external-provisioner/commit/1651783e12c706c596e9f403c190c9bde28b9a8f
+https://github.com/kubernetes-csi/external-provisioner/blob/b7bc17b5788996338b49293672ca168884680b12/pkg/controller/controller.go
+https://github.com/kubernetes-csi/external-provisioner/blob/1651783e12c706c596e9f403c190c9bde28b9a8f/pkg/controller/controller.go",https://github.com/kubernetes-csi/external-provisioner,b7bc17b5788996338b49293672ca168884680b12,1651783e12c706c596e9f403c190c9bde28b9a8f
+27,DCT-0087,HBASE,HBASE-19483,getRSGroupInfoOfTable,review2,authorization,yes,no,,https://issues.apache.org/jira/browse/HBASE-19483,https://github.com/apache/hbase/commit/7ddf79946da4bc8f0dfa673b48f29023e5ff5bcf,"https://github.com/apache/hbase/commit/7ddf79946da4bc8f0dfa673b48f29023e5ff5bcf
+https://issues.apache.org/jira/browse/HBASE-19483
+https://issues.apache.org/jira/secure/attachment/12905114/HBASE-19483.master.014.patch
+https://github.com/apache/hbase/commit/81ea657ed14f811c3d1d44aeec82f57786f56689
+https://github.com/apache/hbase/blob/5c2161e390e7dbe59b0fd6ab512e6c140968ded2/hbase-rsgroup/src/main/java/org/apache/hadoop/hbase/rsgroup/RSGroupAdminEndpoint.java#L151-L165
+https://github.com/apache/hbase/blob/5c2161e390e7dbe59b0fd6ab512e6c140968ded2/hbase-rsgroup/src/main/java/org/apache/hadoop/hbase/rsgroup/RSGroupAdminServer.java#L75-L80
+https://github.com/apache/hbase/blob/5c2161e390e7dbe59b0fd6ab512e6c140968ded2/hbase-rsgroup/src/main/java/org/apache/hadoop/hbase/rsgroup/RSGroupInfoManagerImpl.java#L234-L241",https://github.com/apache/hbase,5c2161e390e7dbe59b0fd6ab512e6c140968ded2,7ddf79946da4bc8f0dfa673b48f29023e5ff5bcf
+28,DCT-0058,MapReduce,MAPREDUCE-7097,render,review2,authorization,yes,yes,,https://issues.apache.org/jira/browse/MAPREDUCE-7097,https://github.com/apache/hadoop/commit/88cbe57c069a1d2dd3bfb32e3ad742566470a10b,"https://github.com/apache/hadoop/commit/88cbe57c069a1d2dd3bfb32e3ad742566470a10b
+https://issues.apache.org/jira/browse/MAPREDUCE-7097
+https://issues.apache.org/jira/secure/attachment/12925254/MAPREDUCE-7097.005.patch
+https://github.com/apache/hadoop/blob/88cbe57c069a1d2dd3bfb32e3ad742566470a10b/hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-hs/src/main/java/org/apache/hadoop/mapreduce/v2/hs/webapp/HsJobBlock.java#L77
+https://github.com/apache/hadoop/blob/88cbe57c069a1d2dd3bfb32e3ad742566470a10b/hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-hs/src/main/java/org/apache/hadoop/mapreduce/v2/hs/JobHistory.java#L219
+https://github.com/apache/hadoop/blob/88cbe57c069a1d2dd3bfb32e3ad742566470a10b/hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-hs/src/main/java/org/apache/hadoop/mapreduce/v2/hs/CachedHistoryStorage.java#L100
+https://github.com/apache/hadoop/blob/88cbe57c069a1d2dd3bfb32e3ad742566470a10b/hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-hs/src/main/java/org/apache/hadoop/mapreduce/v2/hs/CachedHistoryStorage.java#L169
+https://github.com/apache/hadoop/blob/88cbe57c069a1d2dd3bfb32e3ad742566470a10b/hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-hs/src/main/java/org/apache/hadoop/mapreduce/v2/hs/HistoryFileManager.java#L472
+https://github.com/apache/hadoop/blob/88cbe57c069a1d2dd3bfb32e3ad742566470a10b/hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-hs/src/main/java/org/apache/hadoop/mapreduce/v2/hs/CompletedJob.java#L95
+https://github.com/apache/hadoop/blob/88cbe57c069a1d2dd3bfb32e3ad742566470a10b/hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-hs/src/main/java/org/apache/hadoop/mapreduce/v2/hs/CompletedJob.java#L363
+https://github.com/apache/hadoop/blob/88cbe57c069a1d2dd3bfb32e3ad742566470a10b/hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/main/java/org/apache/hadoop/mapreduce/jobhistory/JobHistoryParser.java#L85",https://github.com/apache/hadoop,d14e26b31fe46fb47a8e99a212c70016fd15a4d9,88cbe57c069a1d2dd3bfb32e3ad742566470a10b
+29,DCT-0394,Kubernetes,K8S-CVE-2017-1002102,,review2,authorization,no,yes,,https://github.com/kubernetes/kubernetes/issues/60814,https://github.com/kubernetes/kubernetes/pull/58720,"https://github.com/kubernetes/kubernetes/issues/60814
+https://github.com/kubernetes/kubernetes/pull/58720
+https://github.com/kubernetes/kubernetes/commit/8c6be65f4ceaf1e56a32fece6ef5c2ac9335add5
+https://github.com/kubernetes/kubernetes/blob/88483ca25d802e04b8c1d2e92e388732aef635e4/pkg/kubelet/kubelet_pods.go
+https://github.com/kubernetes/kubernetes/blob/8c6be65f4ceaf1e56a32fece6ef5c2ac9335add5/pkg/kubelet/kubelet_pods.go",https://github.com/kubernetes/kubernetes,88483ca25d802e04b8c1d2e92e388732aef635e4,8c6be65f4ceaf1e56a32fece6ef5c2ac9335add5
+30,DCT-0490,OpenStack,OPENSTACK-CVE-2017-12440,-,review2,authentication,no,no,,https://bugs.launchpad.net/ossn/+bug/1649333,https://review.opendev.org/c/openstack/aodh/+/493826,"https://bugs.launchpad.net/ossn/+bug/1649333
+https://review.opendev.org/c/openstack/aodh/+/493826",https://github.com/openstack/aodh,f87e0d05c4662c14c7a9f49a0a829cf9bf3edbdb,1f954b3b828d7aa25665787b36f4a14bb0c94c76
+31,DCT-0105,HBASE,HBASE-8692,getTableDescriptors,review2,authorization,yes,no,,https://issues.apache.org/jira/browse/HBASE-8692,https://github.com/apache/hbase/commit/49627667a0dc63a35421e98ec91100d19f6ee523,"https://github.com/apache/hbase/commit/49627667a0dc63a35421e98ec91100d19f6ee523
+https://issues.apache.org/jira/browse/HBASE-8692
+https://issues.apache.org/jira/secure/attachment/12589498/8692.patch",https://github.com/apache/hbase,4e646ebf3d91825c912ff2e2d46195d6ac07d609,49627667a0dc63a35421e98ec91100d19f6ee523
+32,DCT-0480,OpenStack,OPENSTACK-CVE-2014-2237,,review2,authorization,yes,no,,https://bugs.launchpad.net/keystone/+bug/1260080,https://review.opendev.org/c/openstack/keystone/+/60743,"https://bugs.launchpad.net/keystone/+bug/1260080
+https://security.openstack.org/ossa/OSSA-2014-006.html
+https://launchpad.net/bugs/1260080
+https://review.opendev.org/c/openstack/keystone/+/60743",https://github.com/openstack/keystone,57d02590f97a4692e6e7c339dfa61847a58e28a8,813d1254eb4f7a7d40009b23bbadbc4c5cc5daac
+33,DCT-0330,Redis,REDIS-CVE-2023-22458,request,review2,input validation,no,no,,https://nvd.nist.gov/vuln/detail/CVE-2023-22458,https://github.com/redis/redis/commit/37b3b2a7e0e3fa23c49ac5e79b56f4cf816b35de,"https://nvd.nist.gov/vuln/detail/CVE-2023-22458
+https://github.com/redis/redis/commit/37b3b2a7e0e3fa23c49ac5e79b56f4cf816b35de
+https://cveawg.mitre.org/api/cve/CVE-2023-22458
+https://github.com/redis/redis/security/advisories/GHSA-r8w2-2m53-gprj
+https://github.com/redis/redis/commit/16f408b1a0121cacd44cbf8aee275d69dc627f02
+https://github.com/redis/redis/releases/tag/6.2.9
+https://github.com/redis/redis/releases/tag/7.0.8",https://github.com/redis/redis,5453899878f91a323fced7aa07b887a54fe94644,37b3b2a7e0e3fa23c49ac5e79b56f4cf816b35de
+34,DCT-0172,SPARK,SPARK-20070,conf:args,review2,information flow,no,yes,,https://issues.apache.org/jira/browse/SPARK-20070,https://github.com/apache/spark/commit/91fa80fe8a2480d64c430bd10f97b3d44c007bcc,"https://github.com/apache/spark/pull/17397
+https://github.com/apache/spark/commit/91fa80fe8a2480d64c430bd10f97b3d44c007bcc
+https://api.github.com/repos/apache/spark/commits/91fa80fe8a2480d64c430bd10f97b3d44c007bcc",https://github.com/apache/spark,e8810b73c495b6d437dd3b9bb334762126b3c063,91fa80fe8a2480d64c430bd10f97b3d44c007bcc
+35,DCT-0355,ceph,CEPH-CVE-2018-16846,request,review2,input validation,no,no,,http://tracker.ceph.com/issues/35994,https://github.com/ceph/ceph/commit/ab29bed2fc9f961fe895de1086a8208e21ddaddc,"http://tracker.ceph.com/issues/35994
+https://github.com/ceph/ceph/commit/ab29bed2fc9f961fe895de1086a8208e21ddaddc
+https://cveawg.mitre.org/api/cve/CVE-2018-16846
+https://github.com/ceph/ceph/commit/6be81e300a5c4e839b68b8bd6579fcd6c235df97",https://github.com/ceph/ceph,a2acedd2a7e12d58af6db35edbd8a9d29c557578,ab29bed2fc9f961fe895de1086a8208e21ddaddc
+36,DCT-0235,MESOS,MESOS-5164,statistics,review2,authorization,yes,yes,,https://issues.apache.org/jira/browse/MESOS-5164,https://github.com/apache/mesos/commit/fbbcc6af67fe146bb1a12ead11ee96861280247b,"https://issues.apache.org/jira/browse/MESOS-5164
+https://github.com/apache/mesos/commit/fbbcc6af67fe146bb1a12ead11ee96861280247b
+https://github.com/apache/mesos/blob/721a414f64dbb90920202e674b87b42a2c7876f9/src/slave/http.cpp#L622-L654
+https://github.com/apache/mesos/blob/721a414f64dbb90920202e674b87b42a2c7876f9/src/slave/slave.cpp#L5201-L5229
+https://github.com/apache/mesos/blob/721a414f64dbb90920202e674b87b42a2c7876f9/src/slave/containerizer/mesos/containerizer.cpp#L399-L405
+https://github.com/apache/mesos/blob/721a414f64dbb90920202e674b87b42a2c7876f9/3rdparty/libprocess/README.md#L36-L47
+https://github.com/apache/mesos/blob/721a414f64dbb90920202e674b87b42a2c7876f9/src/slave/flags.cpp#L474-L481
+https://github.com/apache/mesos/blob/721a414f64dbb90920202e674b87b42a2c7876f9/src/slave/containerizer/containerizer.cpp#L228-L264
+https://github.com/apache/mesos/blob/721a414f64dbb90920202e674b87b42a2c7876f9/src/slave/containerizer/external_containerizer.cpp#L792-L828
+https://github.com/apache/mesos/blob/721a414f64dbb90920202e674b87b42a2c7876f9/src/slave/containerizer/docker.cpp#L1534-L1596
+https://github.com/apache/mesos/blob/721a414f64dbb90920202e674b87b42a2c7876f9/src/docker/docker.cpp#L801-L840",https://github.com/apache/mesos,721a414f64dbb90920202e674b87b42a2c7876f9,fbbcc6af67fe146bb1a12ead11ee96861280247b
+37,DCT-0268,MONGODB,SERVER-9476,metadata,review2,information flow,no,yes,,https://jira.mongodb.org/browse/SERVER-9476,https://github.com/mongodb/mongo/commit/f85ceb17b37210eef71e8113162c41368bfd5c12,"https://jira.mongodb.org/browse/SERVER-9476
+https://github.com/mongodb/mongo/commit/f85ceb17b37210eef71e8113162c41368bfd5c12",https://github.com/mongodb/mongo,4d5ba6b01fa2d38640ba5bc8bf5c99f305e619bf,f85ceb17b37210eef71e8113162c41368bfd5c12
+38,DCT-0066,HBASE,HBASE-12622,,review2,authorization,no,no,,https://issues.apache.org/jira/browse/HBASE-12622,https://github.com/apache/hbase/commit/c8362a7bb2876e5b4aeb2b979458179b3a650115,"https://github.com/apache/hbase/commit/c8362a7bb2876e5b4aeb2b979458179b3a650115
+https://issues.apache.org/jira/browse/HBASE-12622
+https://issues.apache.org/jira/browse/HBASE-19409",https://github.com/apache/hbase,08754f2c431b829b0d6269bdb23284dd679ed8ca,c8362a7bb2876e5b4aeb2b979458179b3a650115
+39,DCT-0250,MESOS,MESOS-7415,startMaintenance,review2,authorization,yes,no,,https://issues.apache.org/jira/browse/MESOS-7415,https://github.com/apache/mesos/commit/def0b106a4b0a34138a430e2791f69d4a95f9ab1,"https://issues.apache.org/jira/browse/MESOS-7415
+https://github.com/apache/mesos/commit/def0b106a4b0a34138a430e2791f69d4a95f9ab1",https://github.com/apache/mesos,3f838a15f0183bc97ffe040e3baa4942e8df90e7,def0b106a4b0a34138a430e2791f69d4a95f9ab1
+40,DCT-0127,CLOUDSTACK,CLOUDSTACK-CVE-2014-9593,userdata,review2,information flow,no,yes,,https://issues.apache.org/jira/browse/CLOUDSTACK-7952,https://github.com/apache/cloudstack/commit/9f8d0051eda1114db66749df1f011e29312f3320,"https://github.com/apache/cloudstack/commit/9f8d0051eda1114db66749df1f011e29312f3320
+https://issues.apache.org/jira/browse/CLOUDSTACK-7952",https://github.com/apache/cloudstack,1be6fb143ef8735969ee5702a945add955c41465,9f8d0051eda1114db66749df1f011e29312f3320
+41,DCT-0026,YARN,YARN-2071,,review2,authorization,no,no,,https://issues.apache.org/jira/browse/YARN-2071,https://github.com/apache/hadoop/commit/4dd2003373753f586fc7bc819932369314765f60,"https://github.com/apache/hadoop/commit/4dd2003373753f586fc7bc819932369314765f60
+https://issues.apache.org/jira/browse/YARN-2071
+https://issues.apache.org/jira/secure/attachment/12646640/YARN-2071.2.patch",https://github.com/apache/hadoop,7dd378c274bbbbc11f835a99fc5205f5c48c8faa,4dd2003373753f586fc7bc819932369314765f60
+42,DCT-0241,MESOS,MESOS-6305,launchNestedContainer,review2,authorization,yes,yes,,https://issues.apache.org/jira/browse/MESOS-6305,https://github.com/apache/mesos/commit/de2a7f41407b6b171d10675b7a09bcbfea41564d,"https://issues.apache.org/jira/browse/MESOS-6305
+https://github.com/apache/mesos/commit/de2a7f41407b6b171d10675b7a09bcbfea41564d",https://github.com/apache/mesos,19296e0fc2bd28f83bafdf5a7ac48146ee085449,de2a7f41407b6b171d10675b7a09bcbfea41564d
+43,DCT-0438,Kubernetes,K8S-PULL-85700,metadata,review2,information flow,no,yes,,https://github.com/kubernetes/kubernetes/pull/85700/files,https://github.com/kubernetes/kubernetes/pull/85700,"https://github.com/kubernetes/kubernetes/pull/85700/files
+https://github.com/kubernetes/kubernetes/pull/85700
+https://github.com/kubernetes/kubernetes/commit/5bd993b19d098d3192a8e76e7a990ce65b4fa7c1
+https://github.com/kubernetes/kubernetes/blob/0efe584db631e8050f2a5a664a0e5dc5843bc7e6/staging/src/k8s.io/cli-runtime/pkg/resource/visitor.go
+https://github.com/kubernetes/kubernetes/blob/5bd993b19d098d3192a8e76e7a990ce65b4fa7c1/staging/src/k8s.io/cli-runtime/pkg/resource/visitor.go",https://github.com/kubernetes/kubernetes,0efe584db631e8050f2a5a664a0e5dc5843bc7e6,5bd993b19d098d3192a8e76e7a990ce65b4fa7c1
+44,DCT-0354,ceph,CEPH-CVE-2018-14662,,review2,authorization,no,no,,https://bugzilla.redhat.com/show_bug.cgi?id=1637327,https://github.com/ceph/ceph/commit/a2acedd2a7e12d58af6db35edbd8a9d29c557578,"https://bugzilla.redhat.com/show_bug.cgi?id=1637327
+https://github.com/ceph/ceph/commit/a2acedd2a7e12d58af6db35edbd8a9d29c557578
+https://cveawg.mitre.org/api/cve/CVE-2018-14662",https://github.com/ceph/ceph,9bf3c8b1a04b0aa4a3cc78456a508f1c48e70279,a2acedd2a7e12d58af6db35edbd8a9d29c557578
+45,DCT-0015,HDFS,HDFS-8312,renameTo,review2,authorization,no,no,,https://issues.apache.org/jira/browse/HDFS-8312,https://github.com/apache/hadoop/commit/c49333becfa7652460976a61eb86522010bcfeed,"https://github.com/apache/hadoop/commit/c49333becfa7652460976a61eb86522010bcfeed
+https://issues.apache.org/jira/browse/HDFS-8312
+https://issues.apache.org/jira/secure/attachment/12824485/HDFS-8312-005.patch
+https://github.com/apache/hadoop/blob/c49333becfa7652460976a61eb86522010bcfeed/hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/server/namenode/FSDirRenameOp.java#L256
+https://github.com/apache/hadoop/blob/c49333becfa7652460976a61eb86522010bcfeed/hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/server/namenode/FSDirRenameOp.java#L404
+https://github.com/apache/hadoop/blob/c49333becfa7652460976a61eb86522010bcfeed/hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/server/namenode/FSDirRenameOp.java#L689
+https://github.com/apache/hadoop/blob/c49333becfa7652460976a61eb86522010bcfeed/hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/server/namenode/NameNode.java#L832",https://github.com/apache/hadoop,4070caad70db49b50554088d29ac2fbc7ba62a0a,c49333becfa7652460976a61eb86522010bcfeed
+46,DCT-0179,SPARK,SPARK-28642,conf:args,review2,information flow,no,yes,,https://issues.apache.org/jira/browse/SPARK-28642,https://github.com/apache/spark/commit/d19a56f9dbef4c995d80d4b46d03bfbfa4843c5c,"https://github.com/apache/spark/pull/25375
+https://github.com/apache/spark/commit/d19a56f9dbef4c995d80d4b46d03bfbfa4843c5c
+https://api.github.com/repos/apache/spark/commits/d19a56f9dbef4c995d80d4b46d03bfbfa4843c5c",https://github.com/apache/spark,8c0dc386401060feedffb40389c37ea74e903faa,d19a56f9dbef4c995d80d4b46d03bfbfa4843c5c
+47,DCT-0259,MONGODB,MONGODB-CVE-2013-4650,-,review2,authorization,yes,no,,https://jira.mongodb.org/browse/SERVER-9983,https://github.com/mongodb/mongo/commit/23344f8b7506df694f66999693ee3c00dfd6afae,"https://jira.mongodb.org/browse/SERVER-9983
+https://github.com/mongodb/mongo/commit/23344f8b7506df694f66999693ee3c00dfd6afae
+https://cveawg.mitre.org/api/cve/CVE-2013-4650",https://github.com/mongodb/mongo,d2b8eab1cc6f05d6d75df2a7fbd5c81917b588d7,23344f8b7506df694f66999693ee3c00dfd6afae
+48,DCT-0260,MONGODB,MONGODB-CVE-2014-3971,file,review2,input validation,no,no,,https://jira.mongodb.org/browse/SERVER-13753,https://github.com/mongodb/mongo/commit/c22fbc9bc636c4c730569c741a2fb6c46193bf5f,"https://jira.mongodb.org/browse/SERVER-13753
+https://github.com/mongodb/mongo/commit/c22fbc9bc636c4c730569c741a2fb6c46193bf5f
+https://cveawg.mitre.org/api/cve/CVE-2014-3971
+https://github.com/mongodb/mongo/commit/c151e0660b9736fe66b224f1129a16871165251b",https://github.com/mongodb/mongo,ac19511d677a871ab57a9506ee038bd8443ce25e,c22fbc9bc636c4c730569c741a2fb6c46193bf5f
+49,DCT-0422,Kubernetes,K8S-CVE-2020-8564,configfile,review2,information flow,no,no,,https://github.com/kubernetes/kubernetes/issues/95622,https://github.com/kubernetes/kubernetes/pull/94712,"https://github.com/kubernetes/kubernetes/issues/95622
+https://github.com/kubernetes/kubernetes/pull/94712
+https://github.com/kubernetes/kubernetes/commit/11793434dac97a49bfed0150b56ac63e5dc34634
+https://github.com/kubernetes/kubernetes/blob/3a42886dee904cbbbbc593705a64501ec3cb76d5/pkg/credentialprovider/config.go
+https://github.com/kubernetes/kubernetes/blob/11793434dac97a49bfed0150b56ac63e5dc34634/pkg/credentialprovider/config.go",https://github.com/kubernetes/kubernetes,3a42886dee904cbbbbc593705a64501ec3cb76d5,11793434dac97a49bfed0150b56ac63e5dc34634
+50,DCT-0215,KAFKA,KAFKA-CVE-2023-25194,conf:args,review2,input validation,no,yes,,https://nvd.nist.gov/vuln/detail/CVE-2023-25194,https://github.com/apache/kafka/commit/ae22ec1a0ea005664439c3f45111aa34390ecaa1,"https://github.com/apache/kafka/commit/ae22ec1a0ea005664439c3f45111aa34390ecaa1
+https://nvd.nist.gov/vuln/detail/CVE-2023-25194",https://github.com/apache/kafka,68d70cdc399ac427e1e44cc9cfcc4497ecf832c3,ae22ec1a0ea005664439c3f45111aa34390ecaa1
+51,DCT-0162,CLOUDSTACK,CLOUDSTACK-CVE-2024-39864,request,review2,authentication,no,no,,https://nvd.nist.gov/vuln/detail/CVE-2024-39864,https://github.com/apache/cloudstack/commit/4f5561937cbfbdc722caf65b633d2dc57b44d31f,"https://github.com/apache/cloudstack/commit/4f5561937cbfbdc722caf65b633d2dc57b44d31f
+https://nvd.nist.gov/vuln/detail/CVE-2024-39864",https://github.com/apache/cloudstack,154566f914c778d448d4ab07b47b2db874bbf982,4f5561937cbfbdc722caf65b633d2dc57b44d31f
+52,DCT-0095,HBASE,HBASE-19483,removeServers,review2,authorization,yes,yes,,https://issues.apache.org/jira/browse/HBASE-19483,https://github.com/apache/hbase/commit/7ddf79946da4bc8f0dfa673b48f29023e5ff5bcf,"https://github.com/apache/hbase/commit/7ddf79946da4bc8f0dfa673b48f29023e5ff5bcf
+https://issues.apache.org/jira/browse/HBASE-19483
+https://issues.apache.org/jira/secure/attachment/12905114/HBASE-19483.master.014.patch
+https://github.com/apache/hbase/commit/81ea657ed14f811c3d1d44aeec82f57786f56689
+https://github.com/apache/hbase/blob/5c2161e390e7dbe59b0fd6ab512e6c140968ded2/hbase-rsgroup/src/main/java/org/apache/hadoop/hbase/rsgroup/RSGroupAdminEndpoint.java#L303-L319
+https://github.com/apache/hbase/blob/5c2161e390e7dbe59b0fd6ab512e6c140968ded2/hbase-rsgroup/src/main/java/org/apache/hadoop/hbase/rsgroup/RSGroupAdminServer.java#L597-L616
+https://github.com/apache/hbase/blob/5c2161e390e7dbe59b0fd6ab512e6c140968ded2/hbase-rsgroup/src/main/java/org/apache/hadoop/hbase/rsgroup/RSGroupInfoManagerImpl.java#L313-L335
+https://github.com/apache/hbase/blob/5c2161e390e7dbe59b0fd6ab512e6c140968ded2/hbase-rsgroup/src/main/java/org/apache/hadoop/hbase/rsgroup/RSGroupInfoManagerImpl.java#L439-L466
+https://github.com/apache/hbase/blob/5c2161e390e7dbe59b0fd6ab512e6c140968ded2/hbase-rsgroup/src/main/java/org/apache/hadoop/hbase/rsgroup/RSGroupInfoManagerImpl.java#L474-L522
+https://github.com/apache/hbase/blob/5c2161e390e7dbe59b0fd6ab512e6c140968ded2/hbase-rsgroup/src/main/java/org/apache/hadoop/hbase/rsgroup/RSGroupInfoManagerImpl.java#L899-L924",https://github.com/apache/hbase,5c2161e390e7dbe59b0fd6ab512e6c140968ded2,7ddf79946da4bc8f0dfa673b48f29023e5ff5bcf
+53,DCT-0173,SPARK,SPARK-20435,conf:args,review2,information flow,no,yes,,https://issues.apache.org/jira/browse/SPARK-20435,https://github.com/apache/spark/commit/d6efda512e9d40e0a51c03675477bfb20c6bc7ae,"https://github.com/apache/spark/pull/17725
+https://github.com/apache/spark/commit/d6efda512e9d40e0a51c03675477bfb20c6bc7ae
+https://api.github.com/repos/apache/spark/commits/d6efda512e9d40e0a51c03675477bfb20c6bc7ae",https://github.com/apache/spark,b48bb3ab2c8134f6b533af29a241dce114076720,d6efda512e9d40e0a51c03675477bfb20c6bc7ae
+54,DCT-0163,CLOUDSTACK,CLOUDSTACK-CVE-2024-45219,upload,review2,input validation,no,yes,,https://nvd.nist.gov/vuln/detail/CVE-2024-45219,https://github.com/apache/cloudstack/commit/1861e78361e0a2ccdb679cd348a2eb426cf09de7,"https://github.com/apache/cloudstack/commit/1861e78361e0a2ccdb679cd348a2eb426cf09de7
+https://nvd.nist.gov/vuln/detail/CVE-2024-45219",https://github.com/apache/cloudstack,b97bd3bee14010d48d6826715110ca347d01a5e6,1861e78361e0a2ccdb679cd348a2eb426cf09de7
+55,DCT-0204,KAFKA,KAFKA-7915,SASL authentication data,review2,information flow,no,yes,,https://issues.apache.org/jira/browse/KAFKA-7915,https://github.com/apache/kafka/commit/5148d7b0ae1ff4ac5f8c500d345045c050b47f88,"https://github.com/apache/kafka/commit/5148d7b0ae1ff4ac5f8c500d345045c050b47f88
+https://issues.apache.org/jira/browse/KAFKA-7915
+https://github.com/apache/kafka/pull/6252",https://github.com/apache/kafka,c6528424dfce22f18a6938f1bcc9409811719dc3,5148d7b0ae1ff4ac5f8c500d345045c050b47f88
+56,DCT-0481,OpenStack,OPENSTACK-CVE-2014-3520,,review2,authorization,no,no,,https://bugs.launchpad.net/keystone/+bug/1331912,https://review.opendev.org/c/openstack/keystone/+/104216,"https://bugs.launchpad.net/keystone/+bug/1331912
+https://security.openstack.org/ossa/OSSA-2014-022.html
+https://launchpad.net/bugs/1331912
+https://review.opendev.org/c/openstack/keystone/+/104216",https://github.com/openstack/keystone,b2f3b5c25bfa6b2b7b52f8ebae04d2a130b43232,79ad85a8ed9b7a3403367e2b6affe30ee69d21c5
+57,DCT-0118,Zookeeper,ZK-CVE-2024-51504,web,review2,authentication,no,no,,https://www.cve.org/CVERecord?id=CVE-2024-51504,https://github.com/apache/zookeeper/commit/978d431f6e241dd7f58c5b105afcf4443f5bcbcb,"https://github.com/apache/zookeeper/commit/2c2b74c1c11b6531aabb1bf06782e859048d5983
+https://github.com/apache/zookeeper/commit/978d431f6e241dd7f58c5b105afcf4443f5bcbcb
+https://github.com/apache/zookeeper/compare/2c2b74c1c11b6531aabb1bf06782e859048d5983...978d431f6e241dd7f58c5b105afcf4443f5bcbcb
+https://zookeeper.apache.org/security/#cve-2024-51504",https://github.com/apache/zookeeper,0cf36616dffe3164bf46b3b8c627f6cc5e37e8c8,978d431f6e241dd7f58c5b105afcf4443f5bcbcb
+58,DCT-0248,MESOS,MESOS-7414,SET_LOGGING_LEVEL,review2,authorization,yes,no,,https://issues.apache.org/jira/browse/MESOS-7414,https://github.com/apache/mesos/commit/9ea7fae68477c7cb8e33e04fd32616a44ee9be2b,"https://issues.apache.org/jira/browse/MESOS-7414
+https://github.com/apache/mesos/commit/9ea7fae68477c7cb8e33e04fd32616a44ee9be2b",https://github.com/apache/mesos,0606514dddd6c5d8b75fd084ef82357f23e6c8fb,9ea7fae68477c7cb8e33e04fd32616a44ee9be2b
+59,DCT-0437,Kubernetes,K8S-PULL-42185,conf:args,review2,information flow,no,yes,,https://github.com/kubernetes/kubernetes/pull/42185,https://github.com/kubernetes/kubernetes/pull/42185,"https://github.com/kubernetes/kubernetes/pull/42185
+https://github.com/kubernetes/kubernetes/commit/17b6c17536d38da9d0796972203a4a84eda4701b
+https://github.com/kubernetes/kubernetes/blob/4e46ae1d3b86a789816f0468c11f37cc6fe4838b/staging/src/k8s.io/apiserver/pkg/endpoints/handlers/rest.go
+https://github.com/kubernetes/kubernetes/blob/17b6c17536d38da9d0796972203a4a84eda4701b/staging/src/k8s.io/apiserver/pkg/endpoints/handlers/rest.go",https://github.com/kubernetes/kubernetes,4e46ae1d3b86a789816f0468c11f37cc6fe4838b,17b6c17536d38da9d0796972203a4a84eda4701b
+60,DCT-0262,MONGODB,MONGODB-CVE-2016-6494,.dbshell history,review2,information flow,no,no,,https://jira.mongodb.org/browse/SERVER-25335,https://github.com/mongodb/mongo/commit/e6b5935caccd012bccef945b4df82149a5a9957c,"https://jira.mongodb.org/browse/SERVER-25335
+https://jira.mongodb.org/rest/api/2/issue/SERVER-25335
+https://github.com/mongodb/mongo/pull/1106#issuecomment-244831920
+https://github.com/mongodb/mongo/commit/035cf2afc04988b22cb67f4ebfd77e9b344cb6e0
+https://github.com/mongodb/mongo/commit/f2c3376d70a3540d3bee5e32abe9d5517f571369
+https://github.com/mongodb/mongo/blob/c5353005e1b088851f30342b0f40377c54021a89/src/mongo/shell/linenoise.cpp#L2767
+https://github.com/mongodb/mongo/blob/e6b5935caccd012bccef945b4df82149a5a9957c/src/mongo/shell/linenoise.cpp#L2767",https://github.com/mongodb/mongo,c5353005e1b088851f30342b0f40377c54021a89,e6b5935caccd012bccef945b4df82149a5a9957c
+61,DCT-0336,Redis,REDIS-CVE-2021-32672,request,review2,information flow,no,no,,https://nvd.nist.gov/vuln/detail/CVE-2021-32672,https://github.com/redis/redis/commit/3e09be56a8a65ad2549452e5bf7a36eb991b8954,"https://nvd.nist.gov/vuln/detail/CVE-2021-32672
+https://github.com/redis/redis/commit/3e09be56a8a65ad2549452e5bf7a36eb991b8954
+https://cveawg.mitre.org/api/cve/CVE-2021-32672
+https://github.com/redis/redis/security/advisories/GHSA-9mj9-xx53-qmxm
+https://github.com/redis/redis/commit/6ac3c0b7abd35f37201ed2d6298ecef4ea1ae1dd",https://github.com/redis/redis,757f8f771eaa6ed5bf3dcae8fe1ece3fa0de2746,3e09be56a8a65ad2549452e5bf7a36eb991b8954
+62,DCT-0047,YARN,YARN-CVE-2018-11766,command,review2,input validation,no,no,,https://hadoop.apache.org/cve_list.html,https://github.com/apache/hadoop/commit/7be1bc52bfb95768dd97374ccbe0769c1a732b6b,"https://github.com/apache/hadoop/commit/7be1bc52bfb95768dd97374ccbe0769c1a732b6b
+https://hadoop.apache.org/cve_list.html",https://github.com/apache/hadoop,45a1c680c276c4501402f7bc4cebcf85a6fbc7f5,7be1bc52bfb95768dd97374ccbe0769c1a732b6b
+63,DCT-0255,MESOS,MESOS-8473,GET_OPERATIONS,review2,authorization,yes,yes,,https://issues.apache.org/jira/browse/MESOS-8473,https://github.com/apache/mesos/commit/4d907dc3953086bc75cbe0e3d574c6c1c128b9c3,"https://issues.apache.org/jira/browse/MESOS-8473
+https://github.com/apache/mesos/commit/4d907dc3953086bc75cbe0e3d574c6c1c128b9c3",https://github.com/apache/mesos,28b375abd20af0851b99bf034ca683559ef233a0,4d907dc3953086bc75cbe0e3d574c6c1c128b9c3
+64,DCT-0338,Redis,REDIS-CVE-2021-29477,request,review2,input validation,no,no,,https://nvd.nist.gov/vuln/detail/CVE-2021-29477,https://github.com/redis/redis/commit/92e3b1802f72ca0c5b0bde97f01d9b57a758d85c,"https://nvd.nist.gov/vuln/detail/CVE-2021-29477
+https://github.com/redis/redis/commit/92e3b1802f72ca0c5b0bde97f01d9b57a758d85c
+https://cveawg.mitre.org/api/cve/CVE-2021-29477
+https://github.com/redis/redis/security/advisories/GHSA-vqxj-26vj-996g",https://github.com/redis/redis,046352069396fe3be0a50ca505cb65af15c0d995,92e3b1802f72ca0c5b0bde97f01d9b57a758d85c
+65,DCT-0376,etcd,ETCD-CVE-2018-16886,,review2,authentication,no,yes,,https://github.com/etcd-io/etcd/pull/10366,https://github.com/etcd-io/etcd/commit/0818e6182f06ad3ffba46b6abe8f9a8187ac667c,"https://github.com/etcd-io/etcd/pull/10366
+https://github.com/etcd-io/etcd/commit/83c051b701d33261eef91a719e4421c81b000ba4
+https://github.com/etcd-io/etcd/commit/0818e6182f06ad3ffba46b6abe8f9a8187ac667c
+https://cveawg.mitre.org/api/cve/CVE-2018-16886
+https://github.com/etcd-io/etcd/blob/1eee465a43720d713bb69f7b7f5e120135fdb1ac/CHANGELOG-3.3.md#security-authentication
+https://github.com/etcd-io/etcd/blob/1eee465a43720d713bb69f7b7f5e120135fdb1ac/CHANGELOG-3.2.md#security-authentication
+https://api.github.com/repos/etcd-io/etcd/pulls/10366/commits",https://github.com/etcd-io/etcd,400b568fd63e8b84758b9c64ca36c85cd6cf7320,0818e6182f06ad3ffba46b6abe8f9a8187ac667c
+66,DCT-0232,MESOS,MESOS-3862,set,review2,authorization,yes,yes,,https://issues.apache.org/jira/browse/MESOS-3862,https://github.com/apache/mesos/commit/2940586f64383668ecaf722c279f325d04fb3781,"https://issues.apache.org/jira/browse/MESOS-3862
+https://github.com/apache/mesos/commit/2940586f64383668ecaf722c279f325d04fb3781",https://github.com/apache/mesos,df99dbb87cd93e392efb59d8d49c1376652e3bbb,2940586f64383668ecaf722c279f325d04fb3781
+67,DCT-0166,SPARK,SPARK-12504,conf:args,review2,information flow,no,yes,,https://issues.apache.org/jira/browse/SPARK-12504,https://github.com/apache/spark/commit/0d42292f6a2dbe626e8f6a50e6c61dd79533f235,"https://github.com/apache/spark/pull/10452
+https://github.com/apache/spark/commit/0d42292f6a2dbe626e8f6a50e6c61dd79533f235
+https://api.github.com/repos/apache/spark/commits/0d42292f6a2dbe626e8f6a50e6c61dd79533f235",https://github.com/apache/spark,df8bd97520fc67dad95141c5a8cf2e0d5332e693,0d42292f6a2dbe626e8f6a50e6c61dd79533f235
+68,DCT-0148,CLOUDSTACK,CLOUDSTACK-CVE-2024-45693,web,review2,input validation,no,no,,https://nvd.nist.gov/vuln/detail/CVE-2024-45693,https://github.com/apache/cloudstack/commit/124d6b8b816a88d13ee46e7e3e56177aefbecef9,"https://github.com/apache/cloudstack/commit/124d6b8b816a88d13ee46e7e3e56177aefbecef9
+https://nvd.nist.gov/vuln/detail/CVE-2024-45693",https://github.com/apache/cloudstack,1861e78361e0a2ccdb679cd348a2eb426cf09de7,124d6b8b816a88d13ee46e7e3e56177aefbecef9
+69,DCT-0042,YARN,YARN-CVE-2014-3627,command arg,review2,input validation,no,yes,,https://nvd.nist.gov/vuln/detail/CVE-2014-3627,https://github.com/apache/hadoop/commit/745c9a01243b8eefc72d89d1164d7d010b80983b,"https://github.com/apache/hadoop/commit/745c9a01243b8eefc72d89d1164d7d010b80983b
+https://nvd.nist.gov/vuln/detail/CVE-2014-3627",https://github.com/apache/hadoop,8b0f9073429a803942422618173c9ba449f3728c,745c9a01243b8eefc72d89d1164d7d010b80983b
+70,DCT-0001,HDFS,HDFS-CVE-2021-37404,args,review2,input validation,no,no,,https://lists.apache.org/thread/2h56ztcj3ojc66qzf1nno88vjw9vd4wo,https://github.com/apache/hadoop/commit/4972e7a246f4aab665fd04ce72d1848bc5da9d4e,"https://github.com/apache/hadoop/commit/4972e7a246f4aab665fd04ce72d1848bc5da9d4e
+https://lists.apache.org/thread/2h56ztcj3ojc66qzf1nno88vjw9vd4wo",https://github.com/apache/hadoop,23e2a0b2021e87599339902353326f338505ba87,4972e7a246f4aab665fd04ce72d1848bc5da9d4e
+71,DCT-0070,HBASE,HBASE-13085,conf:file,review2,authorization,no,no,,https://issues.apache.org/jira/browse/HBASE-13085,https://github.com/apache/hbase/commit/c3a9c2a87fcf660348b80ac66c9c0c6341055ed6,"https://github.com/apache/hbase/commit/c3a9c2a87fcf660348b80ac66c9c0c6341055ed6
+https://issues.apache.org/jira/browse/HBASE-13085
+https://issues.apache.org/jira/secure/attachment/12700266/HBASE-13085-0.98.patch",https://github.com/apache/hbase,af848f8a71ae298824b4f6c97fa87d512998d311,c3a9c2a87fcf660348b80ac66c9c0c6341055ed6
+72,DCT-0469,OpenStack,OPENSTACK-CVE-2015-7546,-,review2,authorization,no,no,,https://bugs.launchpad.net/keystone/+bug/1490804,https://github.com/openstack/keystonemiddleware/commit/70eeda3e06f5422aa953a38fe93d302079d7cc21,"https://bugs.launchpad.net/keystone/+bug/1490804
+https://github.com/openstack/keystonemiddleware/commit/70eeda3e06f5422aa953a38fe93d302079d7cc21
+https://security.openstack.org/ossa/OSSA-2016-005.html
+https://review.opendev.org/c/openstack/keystonemiddleware/+/266607",https://github.com/openstack/keystonemiddleware,d56d96c8d33556e35ca2abffed689753ee0be740,70eeda3e06f5422aa953a38fe93d302079d7cc21
+73,DCT-0320,Redis,REDIS-CVE-2018-11219,args,review2,input validation,no,yes,,https://github.com/antirez/redis/issues/5017,https://github.com/antirez/redis/commit/1eb08bcd4634ae42ec45e8284923ac048beaa4c3,"https://github.com/antirez/redis/issues/5017
+https://github.com/antirez/redis/commit/1eb08bcd4634ae42ec45e8284923ac048beaa4c3
+https://cveawg.mitre.org/api/cve/CVE-2018-11219
+https://github.com/antirez/redis/commit/e89086e09a38cc6713bcd4b9c29abf92cf393936",https://github.com/antirez/redis,52a00201fca331217c3b4b8b634f6a0f57d6b7d3,1eb08bcd4634ae42ec45e8284923ac048beaa4c3
+74,DCT-0081,HBASE,HBASE-19400,setCleanerChoreRunning,review2,authorization,yes,no,,https://issues.apache.org/jira/browse/HBASE-19400,https://github.com/apache/hbase/commit/6b8439366134b6749895b6019bc068d169865b48,"https://github.com/apache/hbase/commit/6b8439366134b6749895b6019bc068d169865b48
+https://issues.apache.org/jira/browse/HBASE-19400
+https://issues.apache.org/jira/secure/attachment/12911226/HBASE-19400.master.007.patch
+https://github.com/apache/hbase/blob/148356a7bfeacce17aa85029348e5548579e78d6/hbase-server/src/main/java/org/apache/hadoop/hbase/master/MasterRpcServices.java#L709-L721
+https://github.com/apache/hbase/blob/148356a7bfeacce17aa85029348e5548579e78d6/hbase-server/src/main/java/org/apache/hadoop/hbase/master/cleaner/CleanerChore.java#L381-L385
+https://github.com/apache/hbase/blob/6b8439366134b6749895b6019bc068d169865b48/hbase-server/src/main/java/org/apache/hadoop/hbase/master/MasterRpcServices.java#L705-L713",https://github.com/apache/hbase,148356a7bfeacce17aa85029348e5548579e78d6,6b8439366134b6749895b6019bc068d169865b48
+75,DCT-0056,MapReduce,MAPREDUCE-6374,,review2,input validation,no,no,,https://issues.apache.org/jira/browse/MAPREDUCE-6374,https://github.com/apache/hadoop/commit/107da29ff9b6efd02b21c96df60c58ac51590ebd,"https://github.com/apache/hadoop/commit/107da29ff9b6efd02b21c96df60c58ac51590ebd
+https://issues.apache.org/jira/browse/MAPREDUCE-6374
+https://issues.apache.org/jira/secure/attachment/12735704/MAPREDUCE-6374.1.patch",https://github.com/apache/hadoop,e13b671aa510f553f4a6a232b4694b6a4cce88ae,107da29ff9b6efd02b21c96df60c58ac51590ebd
+76,DCT-0468,OpenStack,OPENSTACK-CVE-2017-16239,rebuild,review2,authorization,no,no,,https://launchpad.net/bugs/1664931,https://review.opendev.org/c/openstack/nova/+/521186,"https://launchpad.net/bugs/1664931
+https://github.com/openstack/nova/commit/984dd8ad6add4523d93c7ce5a666a32233e02e34
+https://security.openstack.org/ossa/OSSA-2017-005.html
+https://review.opendev.org/c/openstack/nova/+/519662
+https://review.opendev.org/c/openstack/nova/+/521186",https://github.com/openstack/nova,50c23d8c86f238665726b02c846c57ca92b86893,f7c688b8ef88a7390f5b09719a2b3e80368438c0
+77,DCT-0037,YARN,YARN-8455,getFlowRun,review2,authorization,yes,no,,https://issues.apache.org/jira/browse/YARN-8455,https://github.com/apache/hadoop/commit/469b29c0817b7bf1902c9195c4f8d031a909e1c9,"https://github.com/apache/hadoop/commit/469b29c0817b7bf1902c9195c4f8d031a909e1c9
+https://issues.apache.org/jira/browse/YARN-8455
+https://issues.apache.org/jira/secure/attachment/12929677/YARN-8455.004.patch",https://github.com/apache/hadoop,73746c5da76d5e39df131534a1ec35dfc5d2529b,469b29c0817b7bf1902c9195c4f8d031a909e1c9
+78,DCT-0298,memcached,MEMCACHED-CVE-2016-8705,request,review2,input validation,no,yes,,https://talosintelligence.com/vulnerability_reports/TALOS-2016-0220,https://github.com/memcached/memcached/commit/bd578fc34b96abe0f8d99c1409814a09f51ee71c,"https://talosintelligence.com/vulnerability_reports/TALOS-2016-0220
+https://github.com/memcached/memcached/commit/bd578fc34b96abe0f8d99c1409814a09f51ee71c
+https://cveawg.mitre.org/api/cve/CVE-2016-8705
+http://www.talosintelligence.com/reports/TALOS-2016-0220/",https://github.com/memcached/memcached,5d2cc64094632f9855c34bbb4dc19b60b5f4e31a,bd578fc34b96abe0f8d99c1409814a09f51ee71c
+79,DCT-0203,KAFKA,KAFKA-7655,-,review2,fault tolerance,no,yes,,https://issues.apache.org/jira/browse/KAFKA-7655,https://github.com/apache/kafka/commit/dffce6e7ae047a21fb40ec2c27d3d1f562a511a3,"https://github.com/apache/kafka/commit/dffce6e7ae047a21fb40ec2c27d3d1f562a511a3
+https://issues.apache.org/jira/browse/KAFKA-7655
+https://github.com/apache/kafka/pull/5929",https://github.com/apache/kafka,fdd33bcab0b727d87ceb8f242de67d4452ead6e1,dffce6e7ae047a21fb40ec2c27d3d1f562a511a3
+80,DCT-0076,HBASE,HBASE-19400,normalize,review2,authorization,yes,yes,,https://issues.apache.org/jira/browse/HBASE-19400,https://github.com/apache/hbase/commit/6b8439366134b6749895b6019bc068d169865b48,"https://github.com/apache/hbase/commit/6b8439366134b6749895b6019bc068d169865b48
+https://issues.apache.org/jira/browse/HBASE-19400
+https://issues.apache.org/jira/secure/attachment/12911226/HBASE-19400.master.007.patch",https://github.com/apache/hbase,148356a7bfeacce17aa85029348e5548579e78d6,6b8439366134b6749895b6019bc068d169865b48
+81,DCT-0269,MONGODB,SERVER-10689,userdata,review2,information flow,no,no,,https://jira.mongodb.org/browse/SERVER-10869,https://github.com/mongodb/mongo/commit/03a3e1c7afef6e49f56e3bd5b058331646098147,"https://jira.mongodb.org/browse/SERVER-10869
+https://github.com/mongodb/mongo/commit/03a3e1c7afef6e49f56e3bd5b058331646098147
+https://jira.mongodb.org/browse/SERVER-10689
+https://jira.mongodb.org/rest/api/2/issue/SERVER-10689
+https://jira.mongodb.org/rest/api/2/issue/SERVER-10869",https://github.com/mongodb/mongo,fe45bf70ca9ebd865dad424b581e0bab10e16cb0,03a3e1c7afef6e49f56e3bd5b058331646098147
+82,DCT-0185,SPARK,SPARK-CVE-2018-1334,-,review2,authentication,no,yes,,https://nvd.nist.gov/vuln/detail/CVE-2018-1334,https://github.com/apache/spark/commit/850b7d868bbe23e58e1164fc551fac2facbebead,"https://github.com/apache/spark/commit/850b7d868bbe23e58e1164fc551fac2facbebead
+https://nvd.nist.gov/vuln/detail/CVE-2018-1334",https://github.com/apache/spark,f9d6a16cebd55f4dcd1af102ad2fe7ebedee2e74,850b7d868bbe23e58e1164fc551fac2facbebead
+83,DCT-0378,etcd,ETCD-CVE-2018-1099,request,review2,input validation,no,yes,,https://github.com/coreos/etcd/issues/9353,https://github.com/etcd-io/etcd/commit/a7e5790c82039945639798ae9a3289fe787f5e56,"https://github.com/etcd-io/etcd/pull/9372
+https://github.com/etcd-io/etcd/commit/a7e5790c82039945639798ae9a3289fe787f5e56
+https://github.com/coreos/etcd/issues/9353
+https://github.com/etcd-io/etcd/pull/9372/commits",https://github.com/etcd-io/etcd,f0eb772963f048cb91588f853a2037b83b9addde,a7e5790c82039945639798ae9a3289fe787f5e56
+84,DCT-0423,Kubernetes,K8S-CVE-2020-8563,userdata,review2,information flow,no,yes,,https://nvd.nist.gov/vuln/detail/CVE-2020-8563,https://github.com/kubernetes/kubernetes/pull/95236,"https://github.com/kubernetes/kubernetes/issues/95621
+https://github.com/kubernetes/kubernetes/issues/95621#issuecomment-709613088
+https://github.com/kubernetes/kubernetes/pull/95236
+https://github.com/kubernetes/kubernetes/blob/1b4fa94c2131dd0b11b470a280b967b0b10ffe2d/staging/src/k8s.io/legacy-cloud-providers/vsphere/vsphere.go#L1491
+https://github.com/kubernetes/kubernetes/blob/247f6dd09299bc7893c1e0affea11c0255025b96/staging/src/k8s.io/legacy-cloud-providers/vsphere/vsphere.go#L1491",https://github.com/kubernetes/kubernetes,1b4fa94c2131dd0b11b470a280b967b0b10ffe2d,247f6dd09299bc7893c1e0affea11c0255025b96
+85,DCT-0170,SPARK,SPARK-19334,args,review2,input validation,no,yes,,https://issues.apache.org/jira/browse/SPARK-19334,https://github.com/apache/spark/commit/15ef3740dea3d82f64a030d4523ad542485e1453,"https://github.com/apache/spark/pull/16681
+https://github.com/apache/spark/commit/15ef3740dea3d82f64a030d4523ad542485e1453
+https://api.github.com/repos/apache/spark/commits/15ef3740dea3d82f64a030d4523ad542485e1453",https://github.com/apache/spark,cdb691eb4da5dbf52dccf1da0ae57a9b1874f010,15ef3740dea3d82f64a030d4523ad542485e1453
+86,DCT-0467,OpenStack,OPENSTACK-CVE-2018-14432,metadata,review2,authorization,yes,no,,https://bugs.launchpad.net/keystone/+bug/1779205,https://github.com/openstack/keystone/commit/7b1b6a6fc8bdbd2218501282be760d87d096de61,"https://bugs.launchpad.net/keystone/+bug/1779205
+https://github.com/openstack/keystone/commit/7b1b6a6fc8bdbd2218501282be760d87d096de61
+https://security.openstack.org/ossa/OSSA-2018-002.html
+https://review.opendev.org/c/openstack/keystone/+/585788",https://github.com/openstack/keystone,4ca0172fcdb1ce28a1f00d5a0e1bb3d646141803,7b1b6a6fc8bdbd2218501282be760d87d096de61
+87,DCT-0430,Kubernetes,K8S-CVE-2021-25735,,review2,authorization,no,yes,,https://github.com/kubernetes/kubernetes/issues/100096,https://github.com/kubernetes/kubernetes/pull/99946,"https://github.com/kubernetes/kubernetes/issues/100096
+https://github.com/kubernetes/kubernetes/pull/99946
+https://github.com/kubernetes/kubernetes/commit/00e81db174ef7aca497be5f42d87e46d14df2a90
+https://github.com/kubernetes/kubernetes/blob/0aa2e543d4f88299d6f957651743ff9582d9cebf/pkg/apis/core/validation/validation.go
+https://github.com/kubernetes/kubernetes/blob/00e81db174ef7aca497be5f42d87e46d14df2a90/pkg/apis/core/validation/validation.go",https://github.com/kubernetes/kubernetes,0aa2e543d4f88299d6f957651743ff9582d9cebf,00e81db174ef7aca497be5f42d87e46d14df2a90
+88,DCT-0311,Redis,REDIS-CVE-2013-0178,file,review2,input validation,no,yes,,https://github.com/antirez/redis/commit/697af434fbeb2e3ba2ba9687cd283ed1a2734fa5,https://github.com/redis/redis/commit/697af434fbeb2e3ba2ba9687cd283ed1a2734fa5,"https://github.com/antirez/redis/commit/697af434fbeb2e3ba2ba9687cd283ed1a2734fa5
+https://github.com/redis/redis/commit/697af434fbeb2e3ba2ba9687cd283ed1a2734fa5
+https://cveawg.mitre.org/api/cve/CVE-2013-0178
+http://www.openwall.com/lists/oss-security/2013/01/14/5
+http://www.openwall.com/lists/oss-security/2013/01/14/7
+https://www.openwall.com/lists/oss-security/2013/01/14/7",https://github.com/redis/redis,33388d43042273bcf96b3e364fb1432f50c2db08,697af434fbeb2e3ba2ba9687cd283ed1a2734fa5
+89,DCT-0463,OpenStack,OPENSTACK-CVE-2014-0167,__missing_source_2,review2,authorization,yes,no,,https://bugs.launchpad.net/nova/+bug/1290537,https://review.opendev.org/c/openstack/nova/+/86358,"https://bugs.launchpad.net/nova/+bug/1290537
+https://security.openstack.org/ossa/OSSA-2014-011.html
+https://launchpad.net/bugs/1290537
+https://review.opendev.org/c/openstack/nova/+/86358",https://github.com/openstack/nova,9f7ea62d06ecd5dedb6e8304df4900634b4d222a,d4056f8723cc6cefb28ff6e5a7c0df5ea77f82ef
+90,DCT-0473,OpenStack,OPENSTACK-CVE-2012-4413,,review2,authorization,no,no,,https://bugs.launchpad.net/keystone/+bug/1041396,https://review.opendev.org/c/openstack/keystone/+/12868,"https://bugs.launchpad.net/keystone/+bug/1041396
+https://security.openstack.org/ossa/OSSA-2012-014.html
+https://launchpad.net/bugs/1041396
+https://review.opendev.org/c/openstack/keystone/+/12868",https://github.com/openstack/keystone,ee31114d9dfc99bb143241dc547f7b4abeaaafbf,efb6b3fca0ba0ad768b3e803a324043095d326e2
+91,DCT-0111,Zookeeper,ZOOKEEPER-CVE-2014-0085,userdata,review2,information flow,no,yes,,https://issues.apache.org/jira/browse/ZOOKEEPER-1917,https://access.redhat.com/errata/RHSA-2014:0400,"https://bugzilla.redhat.com/show_bug.cgi?id=1067265
+https://access.redhat.com/errata/RHSA-2014:0400
+https://ftp.redhat.com/redhat/jboss/fuse/6.0.0/en/source/jboss-fuse-6.0.0.redhat-024-src.zip
+https://ftp.redhat.com/redhat/jboss/fuse/6.1.0/en/source/fuse-sources-379.zip
+https://github.com/fabric8io/fabric8/commit/39b3e6c43de12fa95f2d33cfafdfe1ccc58b669c
+https://github.com/fabric8io/fabric8/commit/167f2d218fd07461e2b808b19756cb8f3ef2cb93",https://github.com/fabric8io/fabric8,39b3e6c43de12fa95f2d33cfafdfe1ccc58b669c,167f2d218fd07461e2b808b19756cb8f3ef2cb93
+92,DCT-0306,memcached,MEMCACHED-CVE-2020-10931,request,review2,input validation,no,no,,https://nvd.nist.gov/vuln/detail/CVE-2020-10931,https://github.com/memcached/memcached/commit/02c6a2b62ddcb6fa4569a591d3461a156a636305,"https://nvd.nist.gov/vuln/detail/CVE-2020-10931
+https://github.com/memcached/memcached/commit/4df826aafdd6abf0fc483d52774047c3533206dc
+https://github.com/memcached/memcached/commit/02c6a2b62ddcb6fa4569a591d3461a156a636305
+https://cveawg.mitre.org/api/cve/CVE-2020-10931
+https://github.com/memcached/memcached/issues/629
+https://github.com/memcached/memcached/wiki/ReleaseNotes162",https://github.com/memcached/memcached,aac7d69207fa08c0114625fbfb35a11d88a0cace,02c6a2b62ddcb6fa4569a591d3461a156a636305
+93,DCT-0466,OpenStack,OPENSTACK-CVE-2015-3280,-,review2,authorization,no,no,,https://bugs.launchpad.net/nova/+bug/1392527,https://github.com/openstack/nova/commit/5642b17cf4a18543f02a29ddaf4ab1b8d9819b76,"https://bugs.launchpad.net/nova/+bug/1392527
+https://github.com/openstack/nova/commit/5642b17cf4a18543f02a29ddaf4ab1b8d9819b76
+https://security.openstack.org/ossa/OSSA-2015-017.html
+https://review.opendev.org/c/openstack/nova/+/219300",https://github.com/openstack/nova,1f5662812b24f506cba0a0934e66c8e7b6d29ad3,5642b17cf4a18543f02a29ddaf4ab1b8d9819b76
+94,DCT-0435,Kubernetes,K8S-ISSUES-81126,,review2,authentication,no,yes,,https://github.com/kubernetes/kubernetes/issues/81126,https://github.com/kubernetes/kubernetes/pull/81152,"https://github.com/kubernetes/kubernetes/issues/81126
+https://github.com/kubernetes/kubernetes/pull/81152
+https://github.com/kubernetes/kubernetes/commit/f4e39afea082afac7bf6f6936c34e012b7cb3c25
+https://github.com/kubernetes/kubernetes/blob/35cacd44e63c0d54d086c915955f14cacce79afa/staging/src/k8s.io/apiserver/plugin/pkg/authenticator/password/passwordfile/passwordfile.go
+https://github.com/kubernetes/kubernetes/blob/f4e39afea082afac7bf6f6936c34e012b7cb3c25/staging/src/k8s.io/apiserver/plugin/pkg/authenticator/password/passwordfile/passwordfile.go",https://github.com/kubernetes/kubernetes,35cacd44e63c0d54d086c915955f14cacce79afa,f4e39afea082afac7bf6f6936c34e012b7cb3c25
+95,DCT-0021,HDFS,HDFS-CVE-2012-4449,,review2,authentication,no,yes,,https://hadoop.apache.org/cve_list.html,https://github.com/apache/hadoop/commit/d6b7f10438677507fbe1adadec28d219889eab5b,"https://github.com/apache/hadoop/commit/d6b7f10438677507fbe1adadec28d219889eab5b
+https://hadoop.apache.org/cve_list.html",https://github.com/apache/hadoop,c6a250ebb84b1bbf37efad9963459b409afedb55,d6b7f10438677507fbe1adadec28d219889eab5b
+96,DCT-0036,YARN,YARN-8455,getEntity,review2,authorization,yes,no,,https://issues.apache.org/jira/browse/YARN-8455,https://github.com/apache/hadoop/commit/469b29c0817b7bf1902c9195c4f8d031a909e1c9,"https://github.com/apache/hadoop/commit/469b29c0817b7bf1902c9195c4f8d031a909e1c9
+https://issues.apache.org/jira/browse/YARN-8455
+https://issues.apache.org/jira/secure/attachment/12929677/YARN-8455.004.patch",https://github.com/apache/hadoop,73746c5da76d5e39df131534a1ec35dfc5d2529b,469b29c0817b7bf1902c9195c4f8d031a909e1c9
+97,DCT-0292,MONGODB,MONGODB-CVE-2025-0755,request,review2,input validation,no,no,,https://github.com/advisories/GHSA-x43h-8pfv-xx24,https://github.com/mongodb/mongo/commit/0df876e59a6db0f4a940f18d5353609f1202f377,"https://github.com/advisories/GHSA-x43h-8pfv-xx24
+https://github.com/mongodb/mongo/commit/0df876e59a6db0f4a940f18d5353609f1202f377
+https://cveawg.mitre.org/api/cve/CVE-2025-0755
+https://jira.mongodb.org/browse/SERVER-94461
+https://jira.mongodb.org/browse/CDRIVER-5601",https://github.com/mongodb/mongo,cb51d0639b9886f2f06229596899be60ea9fc8f6,0df876e59a6db0f4a940f18d5353609f1202f377
+98,DCT-0270,MONGODB,SERVER-12049,userdata,review2,information flow,no,yes,,https://jira.mongodb.org/browse/SERVER-12049,https://github.com/mongodb/mongo/commit/bc25799bbeaee8e6133804ffa6fece31e8a62236,"https://jira.mongodb.org/browse/SERVER-12049
+https://github.com/mongodb/mongo/commit/bc25799bbeaee8e6133804ffa6fece31e8a62236",https://github.com/mongodb/mongo,76fc4baa3004af615066ba82ef458908ff2eb041,bc25799bbeaee8e6133804ffa6fece31e8a62236
+99,DCT-0252,MESOS,MESOS-7415,maintenanceSchedule,review2,authorization,yes,no,,https://issues.apache.org/jira/browse/MESOS-7415,https://github.com/apache/mesos/commit/def0b106a4b0a34138a430e2791f69d4a95f9ab1,"https://issues.apache.org/jira/browse/MESOS-7415
+https://github.com/apache/mesos/commit/def0b106a4b0a34138a430e2791f69d4a95f9ab1",https://github.com/apache/mesos,3f838a15f0183bc97ffe040e3baa4942e8df90e7,def0b106a4b0a34138a430e2791f69d4a95f9ab1
+100,DCT-0363,ceph,CEPH-CVE-2020-1699,metadata,review2,information flow,no,yes,,https://tracker.ceph.com/issues/41320,https://github.com/ceph/ceph/commit/0443e40c11280ba3b7efcba61522afa70c4f8158,"https://tracker.ceph.com/issues/41320
+https://github.com/ceph/ceph/commit/0443e40c11280ba3b7efcba61522afa70c4f8158
+https://cveawg.mitre.org/api/cve/CVE-2020-1699",https://github.com/ceph/ceph,b2631ba462c22adcb479a1df17c16eb4f125c173,0443e40c11280ba3b7efcba61522afa70c4f8158

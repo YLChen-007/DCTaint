@@ -1,0 +1,26 @@
+﻿workbook,sheet,row,cell,field,case_id,annotation_id,system,vulnerability_id,old_value,new_value,original_value_missing
+dtaintRawdata.xlsx,YARN,15,H15,source,DCT-0038,,YARN,YARN-8455,getFlowRun,getFlowRun2,false
+dtaintRawdata-with-commits-20261121.xlsx,YARN,15,H15,source,DCT-0038,,YARN,YARN-8455,getFlowRun,getFlowRun2,false
+benchmark/ground_truth.xlsx,Vulnerabilities,39,H39,source,DCT-0038,,YARN,YARN-8455,getFlowRun,getFlowRun2,false
+dtaintRawdata.xlsx,YARN,17,H17,source,DCT-0040,,YARN,YARN-8455,getApp,getApp2,false
+dtaintRawdata-with-commits-20261121.xlsx,YARN,17,H17,source,DCT-0040,,YARN,YARN-8455,getApp,getApp2,false
+benchmark/ground_truth.xlsx,Vulnerabilities,41,H41,source,DCT-0040,,YARN,YARN-8455,getApp,getApp2,false
+dtaintRawdata.xlsx,ceph,28,H28,source,DCT-0370,,ceph,CEPH-CVE-2020-10753,request,request2,false
+dtaintRawdata-with-commits-20261121.xlsx,ceph,28,H28,source,DCT-0370,,ceph,CEPH-CVE-2020-10753,request,request2,false
+benchmark/ground_truth.xlsx,Vulnerabilities,371,H371,source,DCT-0370,,ceph,CEPH-CVE-2020-10753,request,request2,false
+dtaintRawdata.xlsx,ceph,31,H31,source,DCT-0373,,ceph,CEPH-CVE-2020-1760,request,request2,false
+dtaintRawdata-with-commits-20261121.xlsx,ceph,31,H31,source,DCT-0373,,ceph,CEPH-CVE-2020-1760,request,request2,false
+benchmark/ground_truth.xlsx,Vulnerabilities,374,H374,source,DCT-0373,,ceph,CEPH-CVE-2020-1760,request,request2,false
+dtaintRawdata.xlsx,Kubernetes,56,H56,source,DCT-0442,,Kubernetes,K8S-CVE-2019-11255,,__missing_source_2,true
+dtaintRawdata-with-commits-20261121.xlsx,Kubernetes,56,H56,source,DCT-0442,,Kubernetes,K8S-CVE-2019-11255,,__missing_source_2,true
+benchmark/ground_truth.xlsx,Vulnerabilities,443,H443,source,DCT-0442,,Kubernetes,K8S-CVE-2019-11255,,__missing_source_2,true
+dtaintRawdata.xlsx,OpenStack,24,H24,source,DCT-0465,,OpenStack,OPENSTACK-CVE-2013-6426,,__missing_source_2,true
+dtaintRawdata-with-commits-20261121.xlsx,OpenStack,24,H24,source,DCT-0465,,OpenStack,OPENSTACK-CVE-2013-6426,,__missing_source_2,true
+benchmark/ground_truth.xlsx,Vulnerabilities,466,H466,source,DCT-0465,,OpenStack,OPENSTACK-CVE-2013-6426,,__missing_source_2,true
+dtaintRawdata.xlsx,OpenStack,22,H22,source,DCT-0463,,OpenStack,OPENSTACK-CVE-2014-0167,,__missing_source_2,true
+dtaintRawdata-with-commits-20261121.xlsx,OpenStack,22,H22,source,DCT-0463,,OpenStack,OPENSTACK-CVE-2014-0167,,__missing_source_2,true
+benchmark/ground_truth.xlsx,Vulnerabilities,464,H464,source,DCT-0463,,OpenStack,OPENSTACK-CVE-2014-0167,,__missing_source_2,true
+access-control-vulnerabilities.xlsx,YARN,12,B12,API,,AUTH-0025,YARN,YARN-8455,getFlowRun,getFlowRun2,false
+benchmark/ground_truth.xlsx,Authorization annotations,26,E26,API,,AUTH-0025,YARN,YARN-8455,getFlowRun,getFlowRun2,false
+access-control-vulnerabilities.xlsx,YARN,14,B14,API,,AUTH-0027,YARN,YARN-8455,getApp,getApp2,false
+benchmark/ground_truth.xlsx,Authorization annotations,28,E28,API,,AUTH-0027,YARN,YARN-8455,getApp,getApp2,false

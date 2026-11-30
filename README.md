@@ -1,5 +1,7 @@
 # DCTaint vulnerability study and benchmark data
 
+The [revision materials](revision/README.md) provide the supplementary keyword search, annotation agreement assessment, and a response-by-response index of manuscript changes and supporting files.
+
 This release separates the study's vulnerability records and authorization annotations from DCTaint-specific analysis annotations and the evaluation counts reported in the paper. The canonical files are:
 
 | File | Worksheets | Contents |
@@ -9,6 +11,10 @@ This release separates the study's vulnerability records and authorization annot
 | [benchmark/SCHEMA.md](benchmark/SCHEMA.md) | — | Every field, identifier, mapping rule, verification status, and known limitation. |
 
 `case_id` identifies a retained study row. It does not certify that two rows with the same CVE or issue identifier represent independent vulnerabilities. The release preserves the original 497-row study population and its classifications. `study_system` records the study's grouping; `repository_url`, `verification_status`, and `commit_notes` describe the audited code attribution.
+
+On 2026-11-28, repeated `source` labels within the same system and vulnerability ID were numbered in original row order: the first value stays unchanged and later values receive suffixes such as `getApp2`, `getFlowRun2`, or `request2`. For a repeated blank source, the first remains blank and later occurrences use explicit missing-value labels such as `__missing_source_2`. Repeated `API` labels in the authorization data follow the same convention. The labels are synchronized between each original workbook and its canonical copy through the existing worksheet/row provenance. [source-numbering-map.csv](source-numbering-map.csv) records every changed label, including its original value and location.
+
+These suffixes distinguish retained records; they are not verified method names and do not prove independent vulnerability instances. In particular, numbering the two populations separately does not establish new links between their rows. Existing `case_id` mappings, unresolved candidates, classifications, component annotations, and reported results are preserved.
 
 As of 2026-11-21, 496 records have a vulnerable source SHA and 495 have both vulnerable and fixed source SHAs. Most pairs identify inspected pre-fix and repaired source snapshots. Some identify vendor release snapshots, dependency updates, downstream packaging changes, or configurable mitigations. These distinctions are recorded per row. A populated SHA pair is not a claim that a case was built or dynamically reproduced, or that every fix is effective under every deployment configuration.
 
@@ -30,7 +36,7 @@ book.close()
 
 Check out the selected SHA in its recorded repository, inspect the linked defect and fix evidence, and establish the build and trigger appropriate to that system. For a confirmed-positive evaluation set, exclude `issue_conflict` records until their identity is resolved. Review inferred attributions and mitigation/configuration restrictions before deciding eligibility. A fixed snapshot describes the recorded defect's repair scope, not a globally vulnerability-free program. Keep evaluation outputs separate from these reference annotations and record the exact revision and environment used in each new run.
 
-The authorization annotations preserve API names, metadata descriptions, permission-checking mechanisms, and cross-component labels independently of DCTaint results. The original `model` field denotes mechanisms M1–M4, not an analyzer configuration. A component is defined at process granularity. Existing component counts and labels are retained; this release does not silently recompute them from that definition.
+The authorization annotations preserve API names, metadata descriptions, permission-checking mechanisms, and cross-component labels independently of DCTaint results. The original `model` field denotes mechanisms M1–M4, not an analyzer configuration. A component is a statically identified execution unit corresponding to a process-level or thread-level role. Inter-component communication includes RPCs across processes and asynchronous message passing between thread-level units. Runtime instances of the same role are not counted separately. This definition follows the manuscript. Existing component counts and labels are retained; this documentation update does not recompute or newly verify them.
 
 The `Legacy analysis` values are historical annotations whose run conditions are not fully documented. In particular, entries for non-Java systems must not be treated as evidence of DCTaint executions. `Reported evaluation` transcribes the paper's grouped counts and outcomes: 96 instances, comprising 87 reported detections and 9 reported misses. It keeps ambiguous record mappings visible and does not invent individual outcomes for repeated IDs. These reported counts are not new experimental results.
 
@@ -38,4 +44,4 @@ Two commit gaps remain: `ZOOKEEPER-2642` has an unresolved issue-identity confli
 
 Analyzer configuration files and runtime logs are not included in this package. The schema documents the available annotations and results; it does not provide a complete executable reproduction bundle for the historical runs.
 
-The original files remain at their existing paths as archival inputs: [dtaintRawdata.xlsx](dtaintRawdata.xlsx), [access-control-vulnerabilities.xlsx](access-control-vulnerabilities.xlsx), and the [commit-enriched source workbook](dtaintRawdata-with-commits-20261121.xlsx). Use the two canonical workbooks above for the separated release. Original labels, unresolved records, and apparent duplicates remain traceable through source worksheet and row fields.
+The legacy files remain at their existing paths: [dtaintRawdata.xlsx](dtaintRawdata.xlsx), [access-control-vulnerabilities.xlsx](access-control-vulnerabilities.xlsx), and the [commit-enriched source workbook](dtaintRawdata-with-commits-20261121.xlsx). Their repeated source/API labels include the numbering update described above; other values are preserved. Use the two canonical workbooks above for the separated release. Original labels, unresolved records, and apparent duplicates remain traceable through source worksheet and row fields and the label-change map.

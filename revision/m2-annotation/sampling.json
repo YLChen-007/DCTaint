@@ -1,0 +1,773 @@
+{
+  "source_sheet": "Vulnerabilities",
+  "population_size": 497,
+  "sample_size": 100,
+  "random_seed": 20261128,
+  "method": "Proportionate stratified random sampling without replacement by study_system; Hamilton largest-remainder allocation; ties use source system order; each stratum sorted by case_id; Python random.Random(seed).sample; final order shuffled by the same RNG.",
+  "python_version": "3.11.5 (tags/v3.11.5:cce6ba9, Aug 24 2023, 14:38:34) [MSC v.1936 64 bit (AMD64)]",
+  "random_generator": "Python random.Random (MT19937)",
+  "label_based_selection_or_resampling": false,
+  "deduplication": "None; retained study rows identified by case_id, not by vulnerability ID.",
+  "strata": [
+    {
+      "study_system": "HDFS",
+      "population_n": 24,
+      "sample_n": 5,
+      "inclusion_probability": 0.20833333333333334,
+      "analysis_weight": 4.8
+    },
+    {
+      "study_system": "YARN",
+      "population_n": 28,
+      "sample_n": 6,
+      "inclusion_probability": 0.21428571428571427,
+      "analysis_weight": 4.666666666666667
+    },
+    {
+      "study_system": "MapReduce",
+      "population_n": 11,
+      "sample_n": 2,
+      "inclusion_probability": 0.18181818181818182,
+      "analysis_weight": 5.5
+    },
+    {
+      "study_system": "HBASE",
+      "population_n": 46,
+      "sample_n": 9,
+      "inclusion_probability": 0.1956521739130435,
+      "analysis_weight": 5.111111111111111
+    },
+    {
+      "study_system": "Zookeeper",
+      "population_n": 12,
+      "sample_n": 2,
+      "inclusion_probability": 0.16666666666666666,
+      "analysis_weight": 6.0
+    },
+    {
+      "study_system": "CLOUDSTACK",
+      "population_n": 44,
+      "sample_n": 9,
+      "inclusion_probability": 0.20454545454545456,
+      "analysis_weight": 4.888888888888889
+    },
+    {
+      "study_system": "SPARK",
+      "population_n": 29,
+      "sample_n": 6,
+      "inclusion_probability": 0.20689655172413793,
+      "analysis_weight": 4.833333333333333
+    },
+    {
+      "study_system": "KAFKA",
+      "population_n": 23,
+      "sample_n": 5,
+      "inclusion_probability": 0.21739130434782608,
+      "analysis_weight": 4.6
+    },
+    {
+      "study_system": "MESOS",
+      "population_n": 38,
+      "sample_n": 8,
+      "inclusion_probability": 0.21052631578947367,
+      "analysis_weight": 4.75
+    },
+    {
+      "study_system": "MONGODB",
+      "population_n": 41,
+      "sample_n": 8,
+      "inclusion_probability": 0.1951219512195122,
+      "analysis_weight": 5.125
+    },
+    {
+      "study_system": "memcached",
+      "population_n": 14,
+      "sample_n": 3,
+      "inclusion_probability": 0.21428571428571427,
+      "analysis_weight": 4.666666666666667
+    },
+    {
+      "study_system": "Redis",
+      "population_n": 33,
+      "sample_n": 7,
+      "inclusion_probability": 0.21212121212121213,
+      "analysis_weight": 4.714285714285714
+    },
+    {
+      "study_system": "ceph",
+      "population_n": 32,
+      "sample_n": 6,
+      "inclusion_probability": 0.1875,
+      "analysis_weight": 5.333333333333333
+    },
+    {
+      "study_system": "etcd",
+      "population_n": 12,
+      "sample_n": 2,
+      "inclusion_probability": 0.16666666666666666,
+      "analysis_weight": 6.0
+    },
+    {
+      "study_system": "Kubernetes",
+      "population_n": 55,
+      "sample_n": 11,
+      "inclusion_probability": 0.2,
+      "analysis_weight": 5.0
+    },
+    {
+      "study_system": "OpenStack",
+      "population_n": 55,
+      "sample_n": 11,
+      "inclusion_probability": 0.2,
+      "analysis_weight": 5.0
+    }
+  ],
+  "selected_records": [
+    {
+      "case_id": "DCT-0302",
+      "study_system": "memcached",
+      "original_sheet": "memcached",
+      "original_row": 7
+    },
+    {
+      "case_id": "DCT-0426",
+      "study_system": "Kubernetes",
+      "original_sheet": "Kubernetes",
+      "original_row": 40
+    },
+    {
+      "case_id": "DCT-0261",
+      "study_system": "MONGODB",
+      "original_sheet": "MONGODB",
+      "original_row": 7
+    },
+    {
+      "case_id": "DCT-0102",
+      "study_system": "HBASE",
+      "original_sheet": "HBASE",
+      "original_row": 40
+    },
+    {
+      "case_id": "DCT-0361",
+      "study_system": "ceph",
+      "original_sheet": "ceph",
+      "original_row": 19
+    },
+    {
+      "case_id": "DCT-0004",
+      "study_system": "HDFS",
+      "original_sheet": "HDFS",
+      "original_row": 5
+    },
+    {
+      "case_id": "DCT-0136",
+      "study_system": "CLOUDSTACK",
+      "original_sheet": "CLOUDSTACK",
+      "original_row": 16
+    },
+    {
+      "case_id": "DCT-0477",
+      "study_system": "OpenStack",
+      "original_sheet": "OpenStack",
+      "original_row": 36
+    },
+    {
+      "case_id": "DCT-0094",
+      "study_system": "HBASE",
+      "original_sheet": "HBASE",
+      "original_row": 32
+    },
+    {
+      "case_id": "DCT-0446",
+      "study_system": "OpenStack",
+      "original_sheet": "OpenStack",
+      "original_row": 5
+    },
+    {
+      "case_id": "DCT-0024",
+      "study_system": "HDFS",
+      "original_sheet": "HDFS",
+      "original_row": 25
+    },
+    {
+      "case_id": "DCT-0402",
+      "study_system": "Kubernetes",
+      "original_sheet": "Kubernetes",
+      "original_row": 16
+    },
+    {
+      "case_id": "DCT-0207",
+      "study_system": "KAFKA",
+      "original_sheet": "KAFKA",
+      "original_row": 14
+    },
+    {
+      "case_id": "DCT-0253",
+      "study_system": "MESOS",
+      "original_sheet": "MESOS",
+      "original_row": 37
+    },
+    {
+      "case_id": "DCT-0340",
+      "study_system": "Redis",
+      "original_sheet": "Redis",
+      "original_row": 31
+    },
+    {
+      "case_id": "DCT-0369",
+      "study_system": "ceph",
+      "original_sheet": "ceph",
+      "original_row": 27
+    },
+    {
+      "case_id": "DCT-0401",
+      "study_system": "Kubernetes",
+      "original_sheet": "Kubernetes",
+      "original_row": 15
+    },
+    {
+      "case_id": "DCT-0343",
+      "study_system": "Redis",
+      "original_sheet": "Redis",
+      "original_row": 34
+    },
+    {
+      "case_id": "DCT-0052",
+      "study_system": "YARN",
+      "original_sheet": "YARN",
+      "original_row": 29
+    },
+    {
+      "case_id": "DCT-0200",
+      "study_system": "KAFKA",
+      "original_sheet": "KAFKA",
+      "original_row": 7
+    },
+    {
+      "case_id": "DCT-0164",
+      "study_system": "CLOUDSTACK",
+      "original_sheet": "CLOUDSTACK",
+      "original_row": 44
+    },
+    {
+      "case_id": "DCT-0160",
+      "study_system": "CLOUDSTACK",
+      "original_sheet": "CLOUDSTACK",
+      "original_row": 40
+    },
+    {
+      "case_id": "DCT-0143",
+      "study_system": "CLOUDSTACK",
+      "original_sheet": "CLOUDSTACK",
+      "original_row": 23
+    },
+    {
+      "case_id": "DCT-0132",
+      "study_system": "CLOUDSTACK",
+      "original_sheet": "CLOUDSTACK",
+      "original_row": 12
+    },
+    {
+      "case_id": "DCT-0372",
+      "study_system": "ceph",
+      "original_sheet": "ceph",
+      "original_row": 30
+    },
+    {
+      "case_id": "DCT-0442",
+      "study_system": "Kubernetes",
+      "original_sheet": "Kubernetes",
+      "original_row": 56
+    },
+    {
+      "case_id": "DCT-0087",
+      "study_system": "HBASE",
+      "original_sheet": "HBASE",
+      "original_row": 25
+    },
+    {
+      "case_id": "DCT-0058",
+      "study_system": "MapReduce",
+      "original_sheet": "MapReduce",
+      "original_row": 7
+    },
+    {
+      "case_id": "DCT-0394",
+      "study_system": "Kubernetes",
+      "original_sheet": "Kubernetes",
+      "original_row": 8
+    },
+    {
+      "case_id": "DCT-0490",
+      "study_system": "OpenStack",
+      "original_sheet": "OpenStack",
+      "original_row": 49
+    },
+    {
+      "case_id": "DCT-0105",
+      "study_system": "HBASE",
+      "original_sheet": "HBASE",
+      "original_row": 43
+    },
+    {
+      "case_id": "DCT-0480",
+      "study_system": "OpenStack",
+      "original_sheet": "OpenStack",
+      "original_row": 39
+    },
+    {
+      "case_id": "DCT-0330",
+      "study_system": "Redis",
+      "original_sheet": "Redis",
+      "original_row": 21
+    },
+    {
+      "case_id": "DCT-0172",
+      "study_system": "SPARK",
+      "original_sheet": "SPARK",
+      "original_row": 8
+    },
+    {
+      "case_id": "DCT-0355",
+      "study_system": "ceph",
+      "original_sheet": "ceph",
+      "original_row": 13
+    },
+    {
+      "case_id": "DCT-0235",
+      "study_system": "MESOS",
+      "original_sheet": "MESOS",
+      "original_row": 19
+    },
+    {
+      "case_id": "DCT-0268",
+      "study_system": "MONGODB",
+      "original_sheet": "MONGODB",
+      "original_row": 14
+    },
+    {
+      "case_id": "DCT-0066",
+      "study_system": "HBASE",
+      "original_sheet": "HBASE",
+      "original_row": 4
+    },
+    {
+      "case_id": "DCT-0250",
+      "study_system": "MESOS",
+      "original_sheet": "MESOS",
+      "original_row": 34
+    },
+    {
+      "case_id": "DCT-0127",
+      "study_system": "CLOUDSTACK",
+      "original_sheet": "CLOUDSTACK",
+      "original_row": 7
+    },
+    {
+      "case_id": "DCT-0026",
+      "study_system": "YARN",
+      "original_sheet": "YARN",
+      "original_row": 3
+    },
+    {
+      "case_id": "DCT-0241",
+      "study_system": "MESOS",
+      "original_sheet": "MESOS",
+      "original_row": 25
+    },
+    {
+      "case_id": "DCT-0438",
+      "study_system": "Kubernetes",
+      "original_sheet": "Kubernetes",
+      "original_row": 52
+    },
+    {
+      "case_id": "DCT-0354",
+      "study_system": "ceph",
+      "original_sheet": "ceph",
+      "original_row": 12
+    },
+    {
+      "case_id": "DCT-0015",
+      "study_system": "HDFS",
+      "original_sheet": "HDFS",
+      "original_row": 16
+    },
+    {
+      "case_id": "DCT-0179",
+      "study_system": "SPARK",
+      "original_sheet": "SPARK",
+      "original_row": 15
+    },
+    {
+      "case_id": "DCT-0259",
+      "study_system": "MONGODB",
+      "original_sheet": "MONGODB",
+      "original_row": 5
+    },
+    {
+      "case_id": "DCT-0260",
+      "study_system": "MONGODB",
+      "original_sheet": "MONGODB",
+      "original_row": 6
+    },
+    {
+      "case_id": "DCT-0422",
+      "study_system": "Kubernetes",
+      "original_sheet": "Kubernetes",
+      "original_row": 36
+    },
+    {
+      "case_id": "DCT-0215",
+      "study_system": "KAFKA",
+      "original_sheet": "KAFKA",
+      "original_row": 22
+    },
+    {
+      "case_id": "DCT-0162",
+      "study_system": "CLOUDSTACK",
+      "original_sheet": "CLOUDSTACK",
+      "original_row": 42
+    },
+    {
+      "case_id": "DCT-0095",
+      "study_system": "HBASE",
+      "original_sheet": "HBASE",
+      "original_row": 33
+    },
+    {
+      "case_id": "DCT-0173",
+      "study_system": "SPARK",
+      "original_sheet": "SPARK",
+      "original_row": 9
+    },
+    {
+      "case_id": "DCT-0163",
+      "study_system": "CLOUDSTACK",
+      "original_sheet": "CLOUDSTACK",
+      "original_row": 43
+    },
+    {
+      "case_id": "DCT-0204",
+      "study_system": "KAFKA",
+      "original_sheet": "KAFKA",
+      "original_row": 11
+    },
+    {
+      "case_id": "DCT-0481",
+      "study_system": "OpenStack",
+      "original_sheet": "OpenStack",
+      "original_row": 40
+    },
+    {
+      "case_id": "DCT-0118",
+      "study_system": "Zookeeper",
+      "original_sheet": "Zookeeper",
+      "original_row": 10
+    },
+    {
+      "case_id": "DCT-0248",
+      "study_system": "MESOS",
+      "original_sheet": "MESOS",
+      "original_row": 32
+    },
+    {
+      "case_id": "DCT-0437",
+      "study_system": "Kubernetes",
+      "original_sheet": "Kubernetes",
+      "original_row": 51
+    },
+    {
+      "case_id": "DCT-0262",
+      "study_system": "MONGODB",
+      "original_sheet": "MONGODB",
+      "original_row": 8
+    },
+    {
+      "case_id": "DCT-0336",
+      "study_system": "Redis",
+      "original_sheet": "Redis",
+      "original_row": 27
+    },
+    {
+      "case_id": "DCT-0047",
+      "study_system": "YARN",
+      "original_sheet": "YARN",
+      "original_row": 24
+    },
+    {
+      "case_id": "DCT-0255",
+      "study_system": "MESOS",
+      "original_sheet": "MESOS",
+      "original_row": 39
+    },
+    {
+      "case_id": "DCT-0338",
+      "study_system": "Redis",
+      "original_sheet": "Redis",
+      "original_row": 29
+    },
+    {
+      "case_id": "DCT-0376",
+      "study_system": "etcd",
+      "original_sheet": "etcd",
+      "original_row": 2
+    },
+    {
+      "case_id": "DCT-0232",
+      "study_system": "MESOS",
+      "original_sheet": "MESOS",
+      "original_row": 16
+    },
+    {
+      "case_id": "DCT-0166",
+      "study_system": "SPARK",
+      "original_sheet": "SPARK",
+      "original_row": 2
+    },
+    {
+      "case_id": "DCT-0148",
+      "study_system": "CLOUDSTACK",
+      "original_sheet": "CLOUDSTACK",
+      "original_row": 28
+    },
+    {
+      "case_id": "DCT-0042",
+      "study_system": "YARN",
+      "original_sheet": "YARN",
+      "original_row": 19
+    },
+    {
+      "case_id": "DCT-0001",
+      "study_system": "HDFS",
+      "original_sheet": "HDFS",
+      "original_row": 2
+    },
+    {
+      "case_id": "DCT-0070",
+      "study_system": "HBASE",
+      "original_sheet": "HBASE",
+      "original_row": 8
+    },
+    {
+      "case_id": "DCT-0469",
+      "study_system": "OpenStack",
+      "original_sheet": "OpenStack",
+      "original_row": 28
+    },
+    {
+      "case_id": "DCT-0320",
+      "study_system": "Redis",
+      "original_sheet": "Redis",
+      "original_row": 11
+    },
+    {
+      "case_id": "DCT-0081",
+      "study_system": "HBASE",
+      "original_sheet": "HBASE",
+      "original_row": 19
+    },
+    {
+      "case_id": "DCT-0056",
+      "study_system": "MapReduce",
+      "original_sheet": "MapReduce",
+      "original_row": 5
+    },
+    {
+      "case_id": "DCT-0468",
+      "study_system": "OpenStack",
+      "original_sheet": "OpenStack",
+      "original_row": 27
+    },
+    {
+      "case_id": "DCT-0037",
+      "study_system": "YARN",
+      "original_sheet": "YARN",
+      "original_row": 14
+    },
+    {
+      "case_id": "DCT-0298",
+      "study_system": "memcached",
+      "original_sheet": "memcached",
+      "original_row": 3
+    },
+    {
+      "case_id": "DCT-0203",
+      "study_system": "KAFKA",
+      "original_sheet": "KAFKA",
+      "original_row": 10
+    },
+    {
+      "case_id": "DCT-0076",
+      "study_system": "HBASE",
+      "original_sheet": "HBASE",
+      "original_row": 14
+    },
+    {
+      "case_id": "DCT-0269",
+      "study_system": "MONGODB",
+      "original_sheet": "MONGODB",
+      "original_row": 15
+    },
+    {
+      "case_id": "DCT-0185",
+      "study_system": "SPARK",
+      "original_sheet": "SPARK",
+      "original_row": 21
+    },
+    {
+      "case_id": "DCT-0378",
+      "study_system": "etcd",
+      "original_sheet": "etcd",
+      "original_row": 4
+    },
+    {
+      "case_id": "DCT-0423",
+      "study_system": "Kubernetes",
+      "original_sheet": "Kubernetes",
+      "original_row": 37
+    },
+    {
+      "case_id": "DCT-0170",
+      "study_system": "SPARK",
+      "original_sheet": "SPARK",
+      "original_row": 6
+    },
+    {
+      "case_id": "DCT-0467",
+      "study_system": "OpenStack",
+      "original_sheet": "OpenStack",
+      "original_row": 26
+    },
+    {
+      "case_id": "DCT-0430",
+      "study_system": "Kubernetes",
+      "original_sheet": "Kubernetes",
+      "original_row": 44
+    },
+    {
+      "case_id": "DCT-0311",
+      "study_system": "Redis",
+      "original_sheet": "Redis",
+      "original_row": 2
+    },
+    {
+      "case_id": "DCT-0463",
+      "study_system": "OpenStack",
+      "original_sheet": "OpenStack",
+      "original_row": 22
+    },
+    {
+      "case_id": "DCT-0473",
+      "study_system": "OpenStack",
+      "original_sheet": "OpenStack",
+      "original_row": 32
+    },
+    {
+      "case_id": "DCT-0111",
+      "study_system": "Zookeeper",
+      "original_sheet": "Zookeeper",
+      "original_row": 3
+    },
+    {
+      "case_id": "DCT-0306",
+      "study_system": "memcached",
+      "original_sheet": "memcached",
+      "original_row": 11
+    },
+    {
+      "case_id": "DCT-0466",
+      "study_system": "OpenStack",
+      "original_sheet": "OpenStack",
+      "original_row": 25
+    },
+    {
+      "case_id": "DCT-0435",
+      "study_system": "Kubernetes",
+      "original_sheet": "Kubernetes",
+      "original_row": 49
+    },
+    {
+      "case_id": "DCT-0021",
+      "study_system": "HDFS",
+      "original_sheet": "HDFS",
+      "original_row": 22
+    },
+    {
+      "case_id": "DCT-0036",
+      "study_system": "YARN",
+      "original_sheet": "YARN",
+      "original_row": 13
+    },
+    {
+      "case_id": "DCT-0292",
+      "study_system": "MONGODB",
+      "original_sheet": "MONGODB",
+      "original_row": 38
+    },
+    {
+      "case_id": "DCT-0270",
+      "study_system": "MONGODB",
+      "original_sheet": "MONGODB",
+      "original_row": 16
+    },
+    {
+      "case_id": "DCT-0252",
+      "study_system": "MESOS",
+      "original_sheet": "MESOS",
+      "original_row": 36
+    },
+    {
+      "case_id": "DCT-0363",
+      "study_system": "ceph",
+      "original_sheet": "ceph",
+      "original_row": 21
+    }
+  ],
+  "excluded_original_annotation_columns": [
+    "type",
+    "root cause",
+    "impact",
+    "component",
+    "source",
+    "sink",
+    "communication type",
+    "commit_notes"
+  ],
+  "source_workbook": "../../benchmark/ground_truth.xlsx",
+  "historical_sampling_source_sha256": "ab0516833837e596e841ff4dd9eee42cdde9ead4ec3210f64b0c94704d840b8d",
+  "release_source_sha256": "dc4963539ea6716c32ec64a88c3fb9c611031606af8c5d9c76877cba771c50d0",
+  "historical_sample_payload_sha256": "abef25f592401d6483fef44585bf7d552ce1988619f99ba478aa0ac6afffa41f",
+  "release_verification": "The same sampling algorithm and seed applied to the release workbook reproduce the exact ordered 100 case_id values and all original stratum sizes. This checks the frozen sample; no replacement sample was drawn for the reported statistics.",
+  "blank_annotation_fields": [
+    "reviewer",
+    "security_mechanism",
+    "is_mpc",
+    "is_cross_component",
+    "involved_components",
+    "decision_basis",
+    "uncertainty_reason"
+  ],
+  "sample_export": "sample-blinded.csv",
+  "sample_export_transformation": "Fixed original matrix; column headers and six evidence-reminder variants translated into English. Case order, identifiers, evidence URLs, commit SHAs, and blank annotation fields retained.",
+  "csv_encoding": "UTF-8 with BOM",
+  "annotation_instructions": {
+    "workflow": "Annotate independently using a separate copy. Preserve case_id. Freeze both completed inputs before discussion or adjudication.",
+    "security_mechanism": [
+      "authentication",
+      "authorization",
+      "input validation",
+      "information flow",
+      "fault tolerance",
+      "undetermined"
+    ],
+    "boolean_decisions": [
+      "yes",
+      "no",
+      "undetermined"
+    ],
+    "unknowns": "Retain uncertain cases with a reason. Do not replace cases or treat a blank as no. The published inputs contain complete decisions for all 100 cases.",
+    "component_definition": "A statically identified execution unit corresponding to a process-level or thread-level role. Inter-component communication includes RPCs across processes and asynchronous message passing between thread-level units. Runtime instances of the same role are not counted separately.",
+    "version_caveat": "Version SHAs locate historical evidence and do not certify reproduction or first-fix identity."
+  }
+}

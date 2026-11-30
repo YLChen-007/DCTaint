@@ -1,0 +1,84 @@
+{
+  "population_size": 497,
+  "sample_size": 100,
+  "system_count": 16,
+  "identity_key": "case_id",
+  "analysis_stage": "pre-adjudication",
+  "weighting": "unweighted sample agreement",
+  "formula": "po = agreements/n; pe = sum_j(n1_j*n2_j)/(n*n); kappa = (po-pe)/(1-pe)",
+  "complete_cases": 100,
+  "excluded_cases": 0,
+  "metrics": [
+    {
+      "decision": "security_mechanism",
+      "n": 100,
+      "agreements": 96,
+      "disagreements": 4,
+      "raw_agreement": 0.96,
+      "expected_agreement": 0.3016,
+      "cohens_kappa": 0.9427262313860252,
+      "review1_counts": {
+        "authentication": 8,
+        "authorization": 42,
+        "fault tolerance": 2,
+        "information flow": 20,
+        "input validation": 28
+      },
+      "review2_counts": {
+        "authentication": 8,
+        "authorization": 42,
+        "fault tolerance": 2,
+        "information flow": 20,
+        "input validation": 28
+      }
+    },
+    {
+      "decision": "is_mpc",
+      "n": 100,
+      "agreements": 98,
+      "disagreements": 2,
+      "raw_agreement": 0.98,
+      "expected_agreement": 0.6566,
+      "cohens_kappa": 0.9417588817705299,
+      "review1_counts": {
+        "no": 79,
+        "yes": 21
+      },
+      "review2_counts": {
+        "no": 77,
+        "yes": 23
+      }
+    },
+    {
+      "decision": "is_cross_component",
+      "n": 100,
+      "agreements": 96,
+      "disagreements": 4,
+      "raw_agreement": 0.96,
+      "expected_agreement": 0.5032,
+      "cohens_kappa": 0.9194847020933977,
+      "review1_counts": {
+        "no": 46,
+        "yes": 54
+      },
+      "review2_counts": {
+        "no": 46,
+        "yes": 54
+      }
+    }
+  ],
+  "all_three_decisions_agree": 90,
+  "disagreement_decisions": 10,
+  "disagreement_cases": 10,
+  "adjudicated_decisions": 10,
+  "pending_agreed_but_reference_different": 5,
+  "input_sha256": {
+    "inputs/review1.csv": "7f9e8129a2308f124d92b838d33eacb945157e58f4c56cd66b934f54826bb0b9",
+    "inputs/review2.csv": "809e4dfa53c35c3e19a2858a1c90813a7a107887a645cc5282cb61aaa0e4173b"
+  },
+  "limits": [
+    "Agreement describes these three decisions on this fixed 100-record sample.",
+    "Both reviewers assigned only two cases to fault tolerance.",
+    "High agreement does not establish correctness or reliability of every fine-grained annotation."
+  ]
+}
